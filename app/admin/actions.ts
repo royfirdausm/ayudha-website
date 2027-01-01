@@ -185,6 +185,21 @@ export async function deleteCategory(id: string) {
   redirect(`${back}?ok=${encodeURIComponent('Kategori dihapus')}`)
 }
 
+export async function savePricelistPdf(fd: FormData) {
+  await requireAdmin()
+  const back = '/admin/peralatan'
+  const url = s(fd, 'pricelist_pdf_url', 800)
+  const label = s(fd, 'pricelist_pdf_label', 80) || 'Download Pricelist PDF'
+  const supabase = await createClient()
+  const { error } = await supabase.from('site_settings').upsert([
+    { key: 'pricelist_pdf_url', value: url || null },
+    { key: 'pricelist_pdf_label', value: label },
+  ])
+  if (error) fail(back, error.message)
+  refreshSite()
+  redirect(`${back}?ok=${encodeURIComponent(url ? 'Pricelist PDF disimpan' : 'Pricelist PDF dihapus')}`)
+}
+
 // ---------- Konten ----------
 export async function savePost(originalId: string | null, fd: FormData) {
   await requireAdmin()

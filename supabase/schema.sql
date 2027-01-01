@@ -389,6 +389,18 @@ create policy "admin artikel" on public.posts for all to authenticated using (pu
 create policy "baca lowongan aktif" on public.jobs for select using (active or public.is_admin());
 create policy "admin lowongan" on public.jobs for all to authenticated using (public.is_admin()) with check (public.is_admin());
 
+-- Pengaturan website (mis. URL file PDF pricelist)
+create table if not exists public.site_settings (
+  key text primary key,
+  value text,
+  updated_at timestamptz not null default now()
+);
+drop trigger if exists site_settings_touch on public.site_settings;
+create trigger site_settings_touch before update on public.site_settings for each row execute function public.touch_updated_at();
+alter table public.site_settings enable row level security;
+create policy "baca pengaturan" on public.site_settings for select using (true);
+create policy "admin pengaturan" on public.site_settings for all to authenticated using (public.is_admin()) with check (public.is_admin());
+
 -- Permintaan sewa: publik hanya lewat fungsi submit_quote_request. Karyawan melihat permintaan yang terkait tugasnya.
 create policy "admin permintaan" on public.quote_requests for all to authenticated using (public.is_admin()) with check (public.is_admin());
 create policy "karyawan lihat permintaan tugasnya" on public.quote_requests for select to authenticated

@@ -1,8 +1,9 @@
 import { adminDb } from '@/lib/auth'
 import Link from 'next/link'
-import { deleteProduct, toggleProductActive } from '@/app/admin/actions'
+import { deleteProduct, savePricelistPdf, toggleProductActive } from '@/app/admin/actions'
 import { ConfirmSubmit, Submit } from '@/components/internal/Buttons'
 import { Flash } from '@/components/internal/Flash'
+import { PdfUpload } from '@/components/internal/PdfUpload'
 import { ProductImage } from '@/components/site/ProductImage'
 import { rp, STOCK_LABEL } from '@/lib/format'
 import type { Category, Product } from '@/lib/types'
@@ -15,10 +16,12 @@ export default async function AdminProducts({
   const sp = await searchParams
   const q = (sp.q ?? '').trim().toLowerCase()
   const supabase = await adminDb()
-  const [pRes, cRes] = await Promise.all([
+  const [pRes, cRes, sRes] = await Promise.all([
     supabase.from('products').select('*').order('code'),
     supabase.from('categories').select('*').order('sort'),
+    supabase.from('site_settings').select('key, value').in('key', ['pricelist_pdf_url', 'pricelist_pdf_label']),
   ])
+  const settingsMap = Object.fromEntries((sRes.data ?? []).map((r: { key: string; value: string | null }) => [r.key, r.value ?? '']))
   const cats = (cRes.data ?? []) as Category[]
   const all = (pRes.data ?? []) as Product[]
   const list = all.filter((p) => {
@@ -50,6 +53,24 @@ export default async function AdminProducts({
         <div className="stat"><span>Tampil di katalog</span><b>{activeCount}</b></div>
         <div className="stat hot"><span>Terbatas / habis</span><b>{lowOrOut}</b></div>
         <div className="stat"><span>Kategori</span><b>{cats.length}</b></div>
+      </div>
+
+      <div className="card" style={{ marginBottom: 20 }}>
+        <h2 style={{ marginBottom: 6 }}>Pricelist PDF di Halaman Katalog</h2>
+        <p className="fine" style={{ marginTop: 0, marginBottom: 14 }}>Unggah file PDF pricelist agar pengunjung di halaman <b>/peralatan</b> bisa langsung mengunduhnya.</p>
+        <form action={savePricelistPdf} style={{ display: 'grid', gap: 12 }}>
+          <div className="fgrid">
+            <div className="fld">
+              <label htmlFor="pl-label">Teks tombol unduh</label>
+              <input id="pl-label" name="pricelist_pdf_label" defaultValue={settingsMap.pricelist_pdf_label || 'Download Pricelist PDF'} placeholder="Download Pricelist PDF" />
+            </div>
+            <div className="fld full">
+              <label>File PDF Pricelist</label>
+              <PdfUpload name="pricelist_pdf_url" defaultValue={settingsMap.pricelist_pdf_url} />
+            </div>
+          </div>
+          <div><Submit className="btn r sm">Simpan Pricelist</Submit></div>
+        </form>
       </div>
 
       <div className="adm-toolbar">

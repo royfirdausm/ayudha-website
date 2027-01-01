@@ -21,7 +21,15 @@ const SORTS: Record<string, (a: Product, b: Product) => number> = {
   az: (a, b) => a.name.localeCompare(b.name, 'id'),
 }
 
-export function Catalog({ products, categories }: { products: Product[]; categories: Category[] }) {
+export function Catalog({
+  products,
+  categories,
+  pricelist,
+}: {
+  products: Product[]
+  categories: Category[]
+  pricelist?: { url: string; label: string } | null
+}) {
   const params = useSearchParams()
   const router = useRouter()
   const urlCat = params.get('kategori')
@@ -84,11 +92,19 @@ export function Catalog({ products, categories }: { products: Product[]; categor
         <nav className="crumb" aria-label="Breadcrumb"><Link href="/">Beranda</Link><span>/</span><span>Peralatan</span></nav>
         <h1>Katalog peralatan</h1>
         <p>Cari, bandingkan, lalu tambahkan peralatan ke permintaan sewa. Semua harga per hari dan bisa berubah sesuai jumlah dan durasi.</p>
-        <label className="search">
-          <Icon name="search" />
-          <span className="sr">Cari peralatan</span>
-          <input type="search" value={q} placeholder="Cari kursi, tenda, sound system…" autoComplete="off" onChange={(e) => { setQ(e.target.value); setPage(1) }} />
-        </label>
+        <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, alignItems: 'center', marginTop: 22 }}>
+          <label className="search" style={{ marginTop: 0, flex: '1 1 320px' }}>
+            <Icon name="search" />
+            <span className="sr">Cari peralatan</span>
+            <input type="search" value={q} placeholder="Cari kursi, tenda, sound system…" autoComplete="off" onChange={(e) => { setQ(e.target.value); setPage(1) }} />
+          </label>
+          {pricelist?.url && (
+            <a className="btn o" href={pricelist.url} target="_blank" rel="noopener noreferrer" download>
+              <Icon name="plan" />
+              {pricelist.label}
+            </a>
+          )}
+        </div>
       </div></div>
       <div className="wrap cat-layout">
         <aside className={`filters${showF ? ' open' : ''}`} id="filters" aria-label="Filter katalog">

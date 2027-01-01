@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import { Suspense } from 'react'
 import { Catalog } from '@/components/site/Catalog'
-import { getCategories, getProducts } from '@/lib/data'
+import { getCategories, getPricelistPdf, getProducts } from '@/lib/data'
 
 export const revalidate = 60
 export const metadata: Metadata = {
@@ -10,10 +10,14 @@ export const metadata: Metadata = {
 }
 
 export default async function CatalogPage() {
-  const [products, categories] = await Promise.all([getProducts(), getCategories()])
+  const [products, categories, pricelist] = await Promise.all([
+    getProducts(),
+    getCategories(),
+    getPricelistPdf(),
+  ])
   return (
     <Suspense>
-      <Catalog products={products} categories={categories} />
+      <Catalog products={products} categories={categories} pricelist={pricelist} />
     </Suspense>
   )
 }

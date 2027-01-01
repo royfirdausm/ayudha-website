@@ -75,3 +75,16 @@ export const getJobs = cache(async (): Promise<Job[]> => {
   if (error) fail('lowongan', error)
   return data as Job[]
 })
+
+export const getPricelistPdf = cache(async (): Promise<{ url: string; label: string } | null> => {
+  if (!hasSupabase) return null
+  const { data, error } = await createPublicClient()
+    .from('site_settings')
+    .select('key, value')
+    .in('key', ['pricelist_pdf_url', 'pricelist_pdf_label'])
+  if (error || !data) return null
+  const map = Object.fromEntries(data.map((r: { key: string; value: string | null }) => [r.key, r.value ?? '']))
+  const url = map.pricelist_pdf_url?.trim()
+  if (!url) return null
+  return { url, label: map.pricelist_pdf_label?.trim() || 'Download Pricelist PDF' }
+})
