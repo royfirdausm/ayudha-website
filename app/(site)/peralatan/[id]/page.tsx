@@ -13,9 +13,22 @@ export const revalidate = 60
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const p = await getProduct((await params).id)
   if (!p) return { title: 'Peralatan tidak ditemukan' }
+  const title = `Sewa ${p.name} Bandung`
+  const description = `Sewa ${p.name} di Kota Bandung & Bandung Raya. ${p.description ?? ''} Harga sewa ${rp(p.price)} per ${p.unit} per hari.`
   return {
-    title: `Sewa ${p.name} Bandung`,
-    description: `Sewa ${p.name} di Kota Bandung & Bandung Raya. ${p.description ?? ''} Harga sewa ${rp(p.price)} per ${p.unit} per hari.`,
+    title,
+    description,
+    openGraph: {
+      title,
+      description,
+      ...(p.image_url ? { images: [{ url: p.image_url, alt: p.name }] } : {}),
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title,
+      description,
+      ...(p.image_url ? { images: [p.image_url] } : {}),
+    },
   }
 }
 

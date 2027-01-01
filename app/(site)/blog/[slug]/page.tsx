@@ -9,7 +9,25 @@ export const revalidate = 60
 
 export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
   const b = await getPost((await params).slug)
-  return b ? { title: b.title, description: b.excerpt ?? undefined } : { title: 'Artikel tidak ditemukan' }
+  if (!b) return { title: 'Artikel tidak ditemukan' }
+  const desc = b.excerpt ?? `Panduan ${b.category} dari Ayudha Event Bandung.`
+  return {
+    title: b.title,
+    description: desc,
+    openGraph: {
+      title: b.title,
+      description: desc,
+      type: 'article',
+      publishedTime: b.published_at,
+      ...(b.image_url ? { images: [{ url: b.image_url, alt: b.title }] } : {}),
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: b.title,
+      description: desc,
+      ...(b.image_url ? { images: [b.image_url] } : {}),
+    },
+  }
 }
 
 export default async function ArticlePage({ params }: { params: Promise<{ slug: string }> }) {
