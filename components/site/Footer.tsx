@@ -45,10 +45,11 @@ export function Footer({ categories }: { categories: Category[] }) {
         </div>
         <div>
           <h4>Kategori</h4>
-          <ul>
-            {categories.map((c) => (
+          <ul style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '0 16px' }}>
+            {categories.slice(0, 12).map((c) => (
               <li key={c.id}><Link href={`/peralatan?kategori=${c.id}`}>{c.name}</Link></li>
             ))}
+            <li style={{ gridColumn: '1 / -1' }}><Link href="/peralatan">Semua kategori →</Link></li>
           </ul>
         </div>
         <div>
