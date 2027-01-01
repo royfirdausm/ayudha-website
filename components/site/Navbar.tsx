@@ -101,13 +101,13 @@ export function Navbar({ menu }: { menu: MenuData }) {
 
         {panel === 'katalog' && (
           <div className="mega" id="mm-katalog">
-            <div className="mega-in">
+            <div className="mega-in katalog">
               <div className="mega-side">
                 <h3>Katalog</h3>
                 <p>{menu.productCount} jenis peralatan untuk resepsi, acara kantor, dan pameran. Harga per hari, bisa dikirim dan dipasang.</p>
                 <span className="label">Kategori</span>
-                <ul className="mega-list">
-                  {menu.categories.map((c) => (
+                <ul className="mega-list cols2">
+                  {menu.categories.filter((c) => c.count > 0).map((c) => (
                     <li key={c.id}><Link href={`/peralatan?kategori=${c.id}`}>{c.name}<span>{c.count}</span></Link></li>
                   ))}
                 </ul>

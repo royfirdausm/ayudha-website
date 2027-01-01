@@ -543,11 +543,19 @@ p {
   display: grid;
   grid-template-columns: minmax(0, 290px) minmax(0, 1fr);
   gap: 40px;
-  padding: 32px;
+  padding: 28px 32px;
   border: 1px solid var(--line);
   border-radius: 22px;
   background: var(--card);
-  box-shadow: var(--shadow)
+  box-shadow: var(--shadow);
+  max-height: calc(100svh - 92px);
+  overflow-y: auto;
+  overscroll-behavior: contain
+}
+
+.mega-in.katalog {
+  grid-template-columns: minmax(0, 380px) minmax(0, 1fr);
+  gap: 32px
 }
 
 .mega-in.small {
@@ -569,9 +577,20 @@ p {
 }
 
 .mega-list {
-  margin: 10px 0 26px;
+  margin: 10px 0 20px;
   padding: 0;
   list-style: none
+}
+
+.mega-list.cols2 {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 18px
+}
+
+.mega-list.cols2 a {
+  padding: 7px 0;
+  font-size: 13.5px
 }
 
 .mega-list a {
@@ -686,6 +705,7 @@ p {
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
   overflow-y: auto;
+  overscroll-behavior: contain;
   animation: drop .2s ease-out
 }
 
