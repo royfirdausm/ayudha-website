@@ -40,6 +40,9 @@ export const metadata: Metadata = {
     follow: true,
     googleBot: { index: true, follow: true, 'max-image-preview': 'large', 'max-snippet': -1 },
   },
+  verification: {
+    google: '0hHqsL8BUstc3Ad18SBp1ZtP_z2Tj6OvXFwsob8gigU',
+  },
 }
 
 export const viewport: Viewport = { width: 'device-width', initialScale: 1, themeColor: '#F4F3EF' }
