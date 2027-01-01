@@ -4,6 +4,7 @@ import type { Category } from '@/lib/types'
 import { Icon } from '../Icon'
 import { Logo } from '../Logo'
 import { CtaBand } from './CtaBand'
+import { VisitorCounter } from './VisitorCounter'
 
 export function Footer({ categories }: { categories: Category[] }) {
   const wa = waUrl(`Halo ${SITE.name}, saya ingin konsultasi kebutuhan peralatan event.`)
@@ -63,7 +64,7 @@ export function Footer({ categories }: { categories: Category[] }) {
       </div>
       <div className="wrap copy">
         <span>© {new Date().getFullYear()} {SITE.fullName}</span>
-        <span>Bandung, Jawa Barat</span>
+        <VisitorCounter />
       </div>
     </footer>
   )

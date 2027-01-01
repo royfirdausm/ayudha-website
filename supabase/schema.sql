@@ -401,6 +401,22 @@ alter table public.site_settings enable row level security;
 create policy "baca pengaturan" on public.site_settings for select using (true);
 create policy "admin pengaturan" on public.site_settings for all to authenticated using (public.is_admin()) with check (public.is_admin());
 
+create or replace function public.increment_visitor() returns bigint
+language plpgsql security definer set search_path = public as $$
+declare
+  next_val bigint;
+begin
+  insert into public.site_settings (key, value)
+  values ('visitor_count', '1')
+  on conflict (key) do update
+    set value = (coalesce(nullif(public.site_settings.value, ''), '0')::bigint + 1)::text,
+        updated_at = now()
+  returning value::bigint into next_val;
+  return next_val;
+end $$;
+revoke all on function public.increment_visitor() from public;
+grant execute on function public.increment_visitor() to anon, authenticated;
+
 -- Permintaan sewa: publik hanya lewat fungsi submit_quote_request. Karyawan melihat permintaan yang terkait tugasnya.
 create policy "admin permintaan" on public.quote_requests for all to authenticated using (public.is_admin()) with check (public.is_admin());
 create policy "karyawan lihat permintaan tugasnya" on public.quote_requests for select to authenticated
