@@ -22,13 +22,13 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     openGraph: {
       title,
       description,
-      ...(p.image_url ? { images: [{ url: p.image_url, alt: p.name }] } : {}),
+      url: `/peralatan/${p.id}`,
+      type: 'website',
     },
     twitter: {
       card: 'summary_large_image',
       title,
       description,
-      ...(p.image_url ? { images: [p.image_url] } : {}),
     },
   }
 }
