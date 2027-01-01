@@ -42,6 +42,9 @@ export const metadata: Metadata = {
   },
   verification: {
     google: '0hHqsL8BUstc3Ad18SBp1ZtP_z2Tj6OvXFwsob8gigU',
+    other: {
+      'msvalidate.01': 'BA18B25C33200E3FB9F98D8800AC9E54',
+    },
   },
 }
 
