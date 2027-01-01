@@ -90,8 +90,8 @@ export function Catalog({
     <>
       <div className="ph"><div className="wrap">
         <nav className="crumb" aria-label="Breadcrumb"><Link href="/">Beranda</Link><span>/</span><span>Peralatan</span></nav>
-        <h1>Katalog peralatan</h1>
-        <p>Cari, bandingkan, lalu tambahkan peralatan ke permintaan sewa. Semua harga per hari dan bisa berubah sesuai jumlah dan durasi.</p>
+        <h1>Katalog Sewa Peralatan Event Bandung</h1>
+        <p>Spesialis sewa alat pesta Kota Bandung &amp; Bandung Raya. Cari, bandingkan harga sewa per hari, lalu tambahkan ke permintaan penawaran.</p>
         <div style={{ display: 'flex', flexWrap: 'wrap', gap: 12, alignItems: 'center', marginTop: 22 }}>
           <label className="search" style={{ marginTop: 0, flex: '1 1 320px' }}>
             <Icon name="search" />

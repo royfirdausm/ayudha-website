@@ -4,7 +4,10 @@ import { sceneSvg } from '@/lib/art'
 import { SITE } from '@/lib/site'
 import { PageHead } from '../PageHead'
 
-export const metadata: Metadata = { title: 'Tentang Kami', description: 'Penyedia persewaan peralatan pesta, perlengkapan event, dan layanan pendukung acara.' }
+export const metadata: Metadata = {
+  title: 'Tentang Spesialis Sewa Alat Pesta Bandung',
+  description: 'Ayudha Event adalah spesialis sewa alat pesta dan peralatan event terpercaya di Kota Bandung, Kabupaten Bandung, dan Cimahi. Buka 24 jam.',
+}
 
 const STEPS = [
   ['Survei dan denah', 'Kami bantu menghitung kebutuhan dan menyusun tata letak.'],
@@ -26,7 +29,7 @@ const SERVE = ['Individu dan keluarga', 'Event Organizer', 'Wedding Organizer', 
 export default function AboutPage() {
   return (
     <>
-      <PageHead crumb="Tentang Kami" title={`Tentang ${SITE.name}`}>Penyedia persewaan peralatan pesta, perlengkapan event, dan layanan pendukung acara untuk individu, EO, WO, perusahaan, dan instansi.</PageHead>
+      <PageHead crumb="Tentang Kami" title={`Tentang ${SITE.name}`}>Spesialis sewa alat pesta dan peralatan event Kota Bandung &amp; Bandung Raya untuk individu, EO, WO, perusahaan, dan instansi.</PageHead>
       <section className="band"><div className="wrap two">
         <div>
           <h2>Dari gudang ke lokasi acara</h2>

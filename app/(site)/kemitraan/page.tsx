@@ -3,7 +3,10 @@ import { Icon } from '@/components/Icon'
 import { PartnerForm } from '@/components/site/PublicForms'
 import { PageHead } from '../PageHead'
 
-export const metadata: Metadata = { title: 'Kemitraan bisnis', description: 'Kerja sama untuk EO, WO, vendor dekorasi, catering, production house, perusahaan, dan rental partner.' }
+export const metadata: Metadata = {
+  title: 'Kemitraan Vendor & Sewa Alat Pesta Bandung',
+  description: 'Program kemitraan sewa alat pesta Bandung untuk EO, WO, vendor dekorasi, catering, production house, dan perusahaan.',
+}
 
 const TYPES = [
   ['Event Organizer', 'Harga khusus proyek dan prioritas stok di musim ramai.'],

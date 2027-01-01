@@ -18,10 +18,13 @@ export const metadata: Metadata = {
     'Sewa alat pesta dan peralatan event terlengkap di Kota Bandung & Bandung Raya: tenda roder, sarnafil, kursi Tiffany, Futura, meja, panggung, sound system, lighting, LED screen, dan AC standing. Buka 24 jam, dikirim dan dipasang tim sendiri.',
   keywords: [
     'sewa alat pesta bandung',
+    'spesialis sewa alat pesta bandung',
+    'spesialis sewa peralatan event bandung',
     'rental alat pesta kota bandung',
     'sewa peralatan event bandung',
     'sewa tenda roder bandung',
     'sewa kursi tiffany bandung',
+    'sewa kursi futura bandung',
     'sewa panggung bandung',
     'sewa sound system bandung',
     'ayudha event',

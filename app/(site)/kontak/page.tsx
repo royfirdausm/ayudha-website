@@ -4,13 +4,16 @@ import { ContactForm } from '@/components/site/PublicForms'
 import { SITE, waUrl } from '@/lib/site'
 import { PageHead } from '../PageHead'
 
-export const metadata: Metadata = { title: 'Kontak', description: 'Alamat kantor dan gudang, WhatsApp, email, Instagram, dan jam operasional.' }
+export const metadata: Metadata = {
+  title: 'Kontak Sewa Alat Pesta Bandung (24 Jam)',
+  description: 'Alamat gudang spesialis sewa alat pesta Bandung di Jl. Rancamalang No.31 Margaasih, WhatsApp +62 877-8633-6999, buka 24 jam.',
+}
 
 export default function ContactPage() {
   const maps = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(SITE.mapsQuery)}`
   return (
     <>
-      <PageHead crumb="Kontak" title="Kontak">Tanya harga, cek jadwal, atau kunjungi gudang kami untuk melihat langsung peralatan.</PageHead>
+      <PageHead crumb="Kontak" title="Kontak Sewa Alat Pesta Bandung">Tanya harga sewa alat pesta Bandung, cek jadwal ketersediaan, atau kunjungi gudang kami di Margaasih, Bandung.</PageHead>
       <div className="wrap cgrid2">
         <div>
           <ul className="cinfo">

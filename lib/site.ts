@@ -7,7 +7,7 @@ export const SITE = {
   fullName: 'PT Ayudha Wahana Jasa (Ayudha Event)',
   tagline: 'Contractor',
   description:
-    'Persewaan peralatan pesta, perlengkapan event, dan layanan pendukung acara. Dikirim, dipasang, dan dibongkar oleh tim sendiri.',
+    'Spesialis sewa alat pesta dan peralatan event Kota Bandung & Bandung Raya. Menyediakan sewa tenda, kursi, meja, panggung, sound system, dan lighting, dikirim dan dipasang tim sendiri 24 jam.',
   whatsapp: '6287786336999', // format internasional tanpa + dan spasi
   whatsappDisplay: '+62 877-8633-6999',
   email: 'ayudhaevent@gmail.com',

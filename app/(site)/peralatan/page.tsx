@@ -5,8 +5,9 @@ import { getCategories, getPricelistPdf, getProducts } from '@/lib/data'
 
 export const revalidate = 60
 export const metadata: Metadata = {
-  title: 'Katalog peralatan',
-  description: 'Sewa kursi, meja, tenda, panggung, sound system, lighting, LED, tableware, dan genset. Cari, filter, dan susun permintaan sewa.',
+  title: 'Katalog Sewa Alat Pesta & Peralatan Event Bandung',
+  description:
+    'Spesialis sewa alat pesta Bandung: sewa kursi Tiffany & Futura, meja, tenda roder & sarnafil, panggung, sound system, lighting, LED screen, tableware, dan genset di Kota Bandung & Bandung Raya.',
 }
 
 export default async function CatalogPage() {
