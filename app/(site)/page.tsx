@@ -61,19 +61,23 @@ export default async function HomePage() {
 
       <section className="band" aria-labelledby="h-kat">
         <div className="wrap">
-          <div className="head"><div><h2 id="h-kat">Kategori peralatan</h2><p>Enam kelompok peralatan yang bisa digabung dalam satu permintaan sewa.</p></div><Link className="link" href="/peralatan">Buka katalog lengkap</Link></div>
+          <div className="head"><div><h2 id="h-kat">Kategori peralatan</h2><p>Berbagai kelompok peralatan yang bisa digabung dalam satu permintaan sewa.</p></div><Link className="link" href="/peralatan">Buka katalog lengkap</Link></div>
           <div className="cats">
-            {categories.map((c) => (
+            {categories.filter((c) => products.some((p) => p.category_id === c.id)).map((c) => {
+              const catProducts = products.filter((p) => p.category_id === c.id)
+              const photo = catProducts.find((p) => p.image_url)?.image_url
+              return (
               <article className="cat" key={c.id}>
-                <div className="art"><Svg html={vig(c.art ?? [])} /></div>
+                <div className="art">{photo ? <img className="ph-img" src={photo} alt={c.name} loading="lazy" /> : <Svg html={vig(c.art ?? [])} />}</div>
                 <div className="cat-b">
                   <h3>{c.name}</h3>
                   <p>{c.description}</p>
-                  <p className="items">{products.filter((p) => p.category_id === c.id).map((p) => p.name).join(', ')}</p>
+                  <p className="items">{catProducts.map((p) => p.name).join(', ')}</p>
                   <Link className="btn o sm" href={`/peralatan?kategori=${c.id}`}>Lihat Peralatan</Link>
                 </div>
               </article>
-            ))}
+              )
+            })}
           </div>
         </div>
       </section>
