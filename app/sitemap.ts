@@ -1,4 +1,5 @@
 import type { MetadataRoute } from 'next'
+import { AREAS } from '@/lib/areas'
 import { getPosts, getProducts } from '@/lib/data'
 
 const BASE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://ayudhaevent.com').replace(/\/$/, '')
@@ -12,6 +13,7 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const staticRoutes: MetadataRoute.Sitemap = [
     { url: `${BASE_URL}/`, lastModified: now, changeFrequency: 'weekly', priority: 1 },
     { url: `${BASE_URL}/peralatan`, lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
+    { url: `${BASE_URL}/area-layanan`, lastModified: now, changeFrequency: 'weekly', priority: 0.9 },
     { url: `${BASE_URL}/permintaan`, lastModified: now, changeFrequency: 'monthly', priority: 0.9 },
     { url: `${BASE_URL}/portofolio`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
     { url: `${BASE_URL}/blog`, lastModified: now, changeFrequency: 'weekly', priority: 0.8 },
@@ -35,5 +37,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.7,
   }))
 
-  return [...staticRoutes, ...productRoutes, ...postRoutes]
+  const areaRoutes: MetadataRoute.Sitemap = AREAS.map((a) => ({
+    url: `${BASE_URL}/area-layanan/${a.slug}`,
+    lastModified: now,
+    changeFrequency: 'monthly',
+    priority: 0.8,
+  }))
+
+  return [...staticRoutes, ...productRoutes, ...postRoutes, ...areaRoutes]
 }

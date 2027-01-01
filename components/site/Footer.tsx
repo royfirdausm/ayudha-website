@@ -38,7 +38,7 @@ export function Footer({ categories }: { categories: Category[] }) {
         <div>
           <h4>Jelajahi</h4>
           <ul>
-            {[['/peralatan', 'Katalog'], ['/blog', 'Panduan'], ['/portofolio', 'Portofolio'], ['/permintaan', 'Minta penawaran'], ['/tentang', 'Tentang kami'], ['/kemitraan', 'Kemitraan'], ['/karir', 'Karir'], ['/kontak', 'Kontak']].map(([h, l]) => (
+            {[['/peralatan', 'Katalog'], ['/area-layanan', 'Area layanan Bandung'], ['/blog', 'Panduan'], ['/portofolio', 'Portofolio'], ['/permintaan', 'Minta penawaran'], ['/tentang', 'Tentang kami'], ['/kemitraan', 'Kemitraan'], ['/karir', 'Karir'], ['/kontak', 'Kontak']].map(([h, l]) => (
               <li key={h}><Link href={h}>{l}</Link></li>
             ))}
           </ul>

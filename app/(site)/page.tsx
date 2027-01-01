@@ -122,6 +122,40 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+
+      <section className="band" aria-labelledby="h-area">
+        <div className="wrap">
+          <div className="head">
+            <div>
+              <h2 id="h-area">Area Layanan Sewa Alat Pesta Bandung Raya</h2>
+              <p>Melayani sewa tenda, sewa kursi, sewa barikade Bandung, panggung, sound system, dan lighting di seluruh kecamatan dan kelurahan Kota Bandung, Kabupaten Bandung, Kota Cimahi, dan Bandung Barat.</p>
+            </div>
+            <Link className="link" href="/area-layanan">Lihat semua kecamatan</Link>
+          </div>
+          <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
+            {[
+              ['margaasih', 'Margaasih'],
+              ['coblong', 'Coblong / Dago'],
+              ['buahbatu', 'Buahbatu'],
+              ['sukajadi', 'Sukajadi / Pasteur'],
+              ['antapani', 'Antapani'],
+              ['arcamanik', 'Arcamanik'],
+              ['gedebage', 'Gedebage'],
+              ['sumur-bandung', 'Sumur Bandung / Braga'],
+              ['cimahi-tengah', 'Cimahi Tengah'],
+              ['cimahi-selatan', 'Cimahi Selatan'],
+              ['soreang', 'Soreang'],
+              ['bojongsoang', 'Bojongsoang'],
+              ['lembang', 'Lembang'],
+              ['padalarang', 'Padalarang'],
+            ].map(([slug, label]) => (
+              <Link key={slug} className="btn o sm" href={`/area-layanan/${slug}`}>
+                Sewa Alat Pesta {label}
+              </Link>
+            ))}
+          </div>
+        </div>
+      </section>
     </>
   )
 }
