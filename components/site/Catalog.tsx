@@ -2,12 +2,12 @@
 import Link from 'next/link'
 import { useRouter, useSearchParams } from 'next/navigation'
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { STOCK_LABEL } from '@/lib/format'
+import { rp, STOCK_LABEL } from '@/lib/format'
 import type { Category, Product, StockStatus } from '@/lib/types'
 import { Icon } from '../Icon'
 import { ProductCard } from './ProductCard'
 
-const PER = 48
+const PER = 200
 const PRICES: [string, string, (p: Product) => boolean][] = [
   ['all', 'Semua harga', () => true],
   ['lt50', 'Di bawah Rp50.000', (p) => p.price < 50000],
@@ -98,12 +98,13 @@ export function Catalog({
             <span className="sr">Cari peralatan</span>
             <input type="search" value={q} placeholder="Cari kursi, tenda, sound system…" autoComplete="off" onChange={(e) => { setQ(e.target.value); setPage(1) }} />
           </label>
-          {pricelist?.url && (
-            <a className="btn o" href={pricelist.url} target="_blank" rel="noopener noreferrer" download>
-              <Icon name="plan" />
-              {pricelist.label}
-            </a>
-          )}
+          <a className="btn r" href={pricelist?.url || '/api/pricelist-pdf'} target="_blank" rel="noopener noreferrer">
+            <Icon name="plan" />
+            {pricelist?.label || 'Download Pricelist PDF'}
+          </a>
+          <a className="btn o" href="#daftar-harga">
+            Daftar Harga
+          </a>
         </div>
       </div></div>
       <div className="wrap cat-layout">
@@ -170,6 +171,73 @@ export function Catalog({
           )}
         </div>
       </div>
+
+      <section id="daftar-harga" className="band tint" aria-labelledby="h-pricelist">
+        <div className="wrap">
+          <div className="head">
+            <div>
+              <h2 id="h-pricelist">Daftar Harga Sewa Resmi</h2>
+              <p>Harga referensi dalam Rupiah per hari. Otomatis mengikuti pembaruan harga dari panel admin.</p>
+            </div>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10 }}>
+              <a className="btn r sm" href={pricelist?.url || '/api/pricelist-pdf'} target="_blank" rel="noopener noreferrer">
+                <Icon name="plan" />
+                {pricelist?.label || 'Download PDF Daftar Harga'}
+              </a>
+              <Link className="btn o sm" href="/permintaan">Minta penawaran</Link>
+            </div>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: 24 }}>
+            {categories
+              .map((c, idx) => ({
+                ...c,
+                num: /^\d+$/.test(c.code) ? c.code.padStart(2, '0') : String(idx + 1).padStart(2, '0'),
+                items: products.filter((p) => p.category_id === c.id),
+              }))
+              .filter((g) => g.items.length > 0)
+              .map((g) => (
+                <div
+                  key={g.id}
+                  style={{
+                    background: '#fff',
+                    border: '1px solid var(--line)',
+                    borderRadius: 14,
+                    padding: '18px 20px',
+                  }}
+                >
+                  <div style={{ display: 'flex', alignItems: 'baseline', gap: 10, paddingBottom: 10, borderBottom: '2px solid var(--navy)', marginBottom: 8 }}>
+                    <span style={{ color: 'var(--red)', fontWeight: 800, fontSize: 16 }}>{g.num}</span>
+                    <h3 style={{ margin: 0, fontSize: 18, color: 'var(--navy)' }}>{g.name}</h3>
+                  </div>
+                  <ul style={{ listStyle: 'none', margin: 0, padding: 0 }}>
+                    {g.items.map((item) => (
+                      <li
+                        key={item.id}
+                        style={{
+                          display: 'flex',
+                          justifyContent: 'space-between',
+                          alignItems: 'center',
+                          gap: 12,
+                          padding: '8px 0',
+                          borderBottom: '1px solid var(--line)',
+                          fontSize: 14.5,
+                        }}
+                      >
+                        <Link href={`/peralatan/${item.id}`} style={{ color: 'var(--ink)', textDecoration: 'none', fontWeight: 500 }}>
+                          {item.name}
+                        </Link>
+                        <span style={{ fontWeight: 700, color: 'var(--navy)', whiteSpace: 'nowrap', fontVariantNumeric: 'tabular-nums' }}>
+                          {rp(item.price)}
+                        </span>
+                      </li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+          </div>
+        </div>
+      </section>
     </>
   )
 }

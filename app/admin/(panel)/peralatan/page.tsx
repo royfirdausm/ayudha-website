@@ -57,7 +57,7 @@ export default async function AdminProducts({
 
       <div className="card" style={{ marginBottom: 20 }}>
         <h2 style={{ marginBottom: 6 }}>Pricelist PDF di Halaman Katalog</h2>
-        <p className="fine" style={{ marginTop: 0, marginBottom: 14 }}>Unggah file PDF pricelist agar pengunjung di halaman <b>/peralatan</b> bisa langsung mengunduhnya.</p>
+        <p className="fine" style={{ marginTop: 0, marginBottom: 14 }}>Secara otomatis, tombol Download PDF di <b>/peralatan</b> selalu menghasilkan PDF terbaru dari daftar harga di bawah. Isi kolom ini hanya jika Anda ingin menggantinya dengan file PDF buatan sendiri.</p>
         <form action={savePricelistPdf} style={{ display: 'grid', gap: 12 }}>
           <div className="fgrid">
             <div className="fld">
