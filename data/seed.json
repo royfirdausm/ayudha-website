@@ -1,0 +1,1683 @@
+{
+ "categories": [
+  {
+   "id": "furniture",
+   "name": "Furniture & Seating",
+   "code": "FS",
+   "description": "Kursi dan meja untuk resepsi, gala dinner, seminar, sampai acara keluarga.",
+   "terms": "Kursi dan meja ditata oleh kru sesuai denah yang disepakati.",
+   "art": [
+    [
+     "tiffany",
+     14,
+     74,
+     176
+    ],
+    [
+     "tiffany",
+     290,
+     74,
+     176
+    ],
+    [
+     "round",
+     110,
+     34,
+     260
+    ]
+   ],
+   "sort": 1
+  },
+  {
+   "id": "tenda",
+   "name": "Tenda & Canopy",
+   "code": "TC",
+   "description": "Dari tenda bazar 3 × 3 m sampai tenda roder bentang 20 m.",
+   "terms": "Harga tenda sudah termasuk pemasangan dan pembongkaran. Area pemasangan harus rata dan bebas kabel di atasnya.",
+   "art": [
+    [
+     "sarnafil",
+     0,
+     74,
+     220
+    ],
+    [
+     "roder",
+     170,
+     24,
+     300
+    ]
+   ],
+   "sort": 2
+  },
+  {
+   "id": "tableware",
+   "name": "Tableware & Catering Equipment",
+   "code": "TW",
+   "description": "Piring, gelas, alat makan, dan perlengkapan prasmanan yang dicuci bersih.",
+   "terms": "Peralatan dikembalikan tanpa sisa makanan. Layanan cuci tersedia dengan biaya tambahan.",
+   "art": [
+    [
+     "piring",
+     0,
+     92,
+     200
+    ],
+    [
+     "chafing",
+     130,
+     30,
+     250
+    ],
+    [
+     "gelas",
+     330,
+     96,
+     150
+    ]
+   ],
+   "sort": 3
+  },
+  {
+   "id": "stage",
+   "name": "Stage & Production",
+   "code": "SP",
+   "description": "Panggung, tata cahaya, suara, layar LED, dan rangka truss.",
+   "terms": "Peralatan produksi disewakan bersama operator selama acara, maksimal 10 jam per hari.",
+   "art": [
+    [
+     "led",
+     0,
+     34,
+     280
+    ],
+    [
+     "sound",
+     250,
+     54,
+     230
+    ]
+   ],
+   "sort": 4
+  },
+  {
+   "id": "dekorasi",
+   "name": "Decoration & Supporting",
+   "code": "DS",
+   "description": "Karpet, standing flower, partisi, podium, dan pembatas antrean.",
+   "terms": "Tema warna dekorasi dikonfirmasi paling lambat H-7.",
+   "art": [
+    [
+     "flower",
+     140,
+     56,
+     200
+    ],
+    [
+     "karpet",
+     0,
+     80,
+     250
+    ],
+    [
+     "rope",
+     250,
+     84,
+     230
+    ]
+   ],
+   "sort": 5
+  },
+  {
+   "id": "tambahan",
+   "name": "Additional Equipment",
+   "code": "AE",
+   "description": "Pendingin, listrik cadangan, dan alat komunikasi panitia.",
+   "terms": "Genset disewakan bersama operator dan solar untuk 8 jam pemakaian.",
+   "art": [
+    [
+     "genset",
+     0,
+     74,
+     260
+    ],
+    [
+     "kipas",
+     236,
+     30,
+     240
+    ]
+   ],
+   "sort": 6
+  }
+ ],
+ "products": [
+  {
+   "id": "futura",
+   "code": "FS-01",
+   "name": "Kursi Futura",
+   "category_id": "furniture",
+   "price": 8000,
+   "unit": "unit",
+   "min_order": 20,
+   "stock_total": 2000,
+   "status": "ok",
+   "popularity": 98,
+   "dimensions": "45 × 50 × 85 cm",
+   "material": "Plastik PP tebal",
+   "note": "Sarung kursi putih tersedia, tambah Rp3.000 per unit",
+   "description": "Kursi plastik bersandaran yang kokoh dan mudah ditata dalam jumlah besar. Pilihan hemat untuk pengajian, arisan, rapat warga, dan acara kantor.",
+   "art": "futura",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "tiffany",
+   "code": "FS-02",
+   "name": "Kursi Tiffany",
+   "category_id": "furniture",
+   "price": 25000,
+   "unit": "unit",
+   "min_order": 20,
+   "stock_total": 1200,
+   "status": "ok",
+   "popularity": 96,
+   "dimensions": "40 × 42 × 92 cm",
+   "material": "Resin PC finishing emas, bantalan busa",
+   "note": "Warna emas, putih, atau transparan",
+   "description": "Kursi chiavari klasik yang menjadi standar resepsi dan gala dinner. Rangka ringan, bantalan empuk, dan tampil rapi di meja bundar.",
+   "art": "tiffany",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "crossback",
+   "code": "FS-03",
+   "name": "Kursi Crossback",
+   "category_id": "furniture",
+   "price": 35000,
+   "unit": "unit",
+   "min_order": 10,
+   "stock_total": 80,
+   "status": "out",
+   "popularity": 80,
+   "dimensions": "48 × 52 × 88 cm",
+   "material": "Kayu mahoni solid, dudukan rotan",
+   "note": "Cocok dipadukan dengan meja panjang kayu",
+   "description": "Kursi kayu bersandaran silang untuk konsep rustic dan garden party. Jumlahnya terbatas, sebaiknya dipesan lebih awal.",
+   "art": "crossback",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "bar",
+   "code": "FS-04",
+   "name": "Kursi Bar",
+   "category_id": "furniture",
+   "price": 30000,
+   "unit": "unit",
+   "min_order": 4,
+   "stock_total": 60,
+   "status": "ok",
+   "popularity": 62,
+   "dimensions": "Diameter 38 cm, tinggi 75 cm",
+   "material": "Dudukan PU, kaki stainless",
+   "note": "Pasangan meja cocktail",
+   "description": "Stool tinggi untuk area cocktail, coffee break, dan booth pameran.",
+   "art": "bar",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "round",
+   "code": "FS-05",
+   "name": "Meja Round",
+   "category_id": "furniture",
+   "price": 75000,
+   "unit": "unit",
+   "min_order": 2,
+   "stock_total": 150,
+   "status": "ok",
+   "popularity": 94,
+   "dimensions": "Diameter 150 cm, tinggi 75 cm",
+   "material": "Rangka besi, top multipleks",
+   "note": "Untuk 8 sampai 10 orang, termasuk taplak dan skirting",
+   "description": "Meja bundar untuk resepsi dan gala dinner, lengkap dengan taplak putih dan skirting. Satu meja nyaman untuk 8 sampai 10 tamu.",
+   "art": "round",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "square",
+   "code": "FS-06",
+   "name": "Meja Kotak",
+   "category_id": "furniture",
+   "price": 45000,
+   "unit": "unit",
+   "min_order": 2,
+   "stock_total": 200,
+   "status": "ok",
+   "popularity": 74,
+   "dimensions": "180 × 75 × 75 cm",
+   "material": "Rangka besi lipat, top multipleks",
+   "note": "Termasuk taplak putih",
+   "description": "Meja persegi panjang serbaguna untuk registrasi, seminar, rapat, dan area kerja panitia.",
+   "art": "square",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "buffet",
+   "code": "FS-07",
+   "name": "Meja Prasmanan",
+   "category_id": "furniture",
+   "price": 60000,
+   "unit": "unit",
+   "min_order": 2,
+   "stock_total": 40,
+   "status": "ok",
+   "popularity": 79,
+   "dimensions": "240 × 75 × 75 cm",
+   "material": "Rangka besi, top multipleks",
+   "note": "Skirting navy, putih, atau merah",
+   "description": "Meja panjang untuk area prasmanan dan stall makanan, sudah termasuk taplak dan skirting berlipit.",
+   "art": "buffet",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "sofa",
+   "code": "FS-08",
+   "name": "Sofa Event",
+   "category_id": "furniture",
+   "price": 350000,
+   "unit": "set",
+   "min_order": 1,
+   "stock_total": 6,
+   "status": "low",
+   "popularity": 66,
+   "dimensions": "Sofa 3 dudukan 190 × 80 × 85 cm",
+   "material": "Rangka kayu, kulit sintetis putih",
+   "note": "1 set: sofa 3 dudukan, 2 sofa tunggal, 1 meja kopi",
+   "description": "Sofa putih untuk VIP lounge, talkshow, dan area foto keluarga pengantin.",
+   "art": "sofa",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "roder",
+   "code": "TC-01",
+   "name": "Tenda Roder",
+   "category_id": "tenda",
+   "price": 45000,
+   "unit": "m²",
+   "min_order": 100,
+   "stock_total": 3000,
+   "status": "ok",
+   "popularity": 88,
+   "dimensions": "Bentang 10, 15, atau 20 m, panjang kelipatan 5 m",
+   "material": "Rangka aluminium, atap dan dinding PVC putih",
+   "note": "Termasuk pemasangan, dinding samping, dan jendela",
+   "description": "Tenda bentang lebar tanpa tiang tengah untuk resepsi, gala dinner, dan pameran besar. Area di dalamnya bebas ditata.",
+   "art": "roder",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "sarnafil",
+   "code": "TC-02",
+   "name": "Tenda Sarnafil",
+   "category_id": "tenda",
+   "price": 650000,
+   "unit": "unit",
+   "min_order": 1,
+   "stock_total": 60,
+   "status": "ok",
+   "popularity": 84,
+   "dimensions": "5 × 5 m, tinggi tiang 2,5 m",
+   "material": "Rangka besi galvanis, atap PVC",
+   "note": "Tersedia juga ukuran 3 × 3 m dan 4 × 4 m",
+   "description": "Tenda beratap limas yang mudah disusun berderet. Pilihan populer untuk acara rumah, bazar, dan area parkir tamu.",
+   "art": "sarnafil",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "dekorasi",
+   "code": "TC-03",
+   "name": "Tenda Dekorasi",
+   "category_id": "tenda",
+   "price": 55000,
+   "unit": "m²",
+   "min_order": 50,
+   "stock_total": 800,
+   "status": "low",
+   "popularity": 70,
+   "dimensions": "Mengikuti ukuran area",
+   "material": "Rangka besi, kain satin dan velvet",
+   "note": "Termasuk plafon kain berlipit dan lampu gantung",
+   "description": "Tenda dengan plafon kain dan gorden samping untuk akad nikah dan resepsi di rumah.",
+   "art": "dekorasi",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "kerucut",
+   "code": "TC-04",
+   "name": "Tenda Kerucut",
+   "category_id": "tenda",
+   "price": 750000,
+   "unit": "unit",
+   "min_order": 1,
+   "stock_total": 12,
+   "status": "ok",
+   "popularity": 58,
+   "dimensions": "5 × 5 m, tinggi puncak 5 m",
+   "material": "Rangka besi, atap PVC putih",
+   "note": "Bisa disambung dengan tenda roder",
+   "description": "Tenda dengan puncak tinggi dan siluet elegan untuk pintu masuk, area VIP, atau lounge outdoor.",
+   "art": "kerucut",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "bazar",
+   "code": "TC-05",
+   "name": "Tenda Bazar",
+   "category_id": "tenda",
+   "price": 250000,
+   "unit": "unit",
+   "min_order": 2,
+   "stock_total": 120,
+   "status": "ok",
+   "popularity": 76,
+   "dimensions": "3 × 3 m",
+   "material": "Rangka besi lipat, atap kanvas",
+   "note": "Termasuk 1 meja dan 2 kursi",
+   "description": "Tenda lipat untuk booth bazar, pameran UMKM, dan pos registrasi.",
+   "art": "bazar",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "piring",
+   "code": "TW-01",
+   "name": "Piring Makan",
+   "category_id": "tableware",
+   "price": 1500,
+   "unit": "pcs",
+   "min_order": 100,
+   "stock_total": 5000,
+   "status": "ok",
+   "popularity": 82,
+   "dimensions": "Diameter 26 cm",
+   "material": "Keramik putih",
+   "note": "Tersedia piring dessert 20 cm",
+   "description": "Piring keramik putih polos yang cocok untuk semua jenis menu prasmanan.",
+   "art": "piring",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "gelas",
+   "code": "TW-02",
+   "name": "Gelas",
+   "category_id": "tableware",
+   "price": 1200,
+   "unit": "pcs",
+   "min_order": 100,
+   "stock_total": 5000,
+   "status": "ok",
+   "popularity": 72,
+   "dimensions": "Goblet 300 ml, tumbler 250 ml",
+   "material": "Kaca bening",
+   "note": "Dikemas dalam rak gelas",
+   "description": "Gelas goblet dan tumbler bening, dikirim dalam rak agar aman di perjalanan.",
+   "art": "gelas",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "cutlery",
+   "code": "TW-03",
+   "name": "Sendok dan Garpu",
+   "category_id": "tableware",
+   "price": 1500,
+   "unit": "set",
+   "min_order": 100,
+   "stock_total": 5000,
+   "status": "ok",
+   "popularity": 70,
+   "dimensions": "Panjang 20 cm",
+   "material": "Stainless steel",
+   "note": "1 set: sendok makan dan garpu",
+   "description": "Sendok dan garpu stainless yang dipoles bersih, dikemas per 50 set.",
+   "art": "cutlery",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "chafing",
+   "code": "TW-04",
+   "name": "Chafing Dish",
+   "category_id": "tableware",
+   "price": 75000,
+   "unit": "unit",
+   "min_order": 2,
+   "stock_total": 120,
+   "status": "ok",
+   "popularity": 86,
+   "dimensions": "Kapasitas 9 liter, 60 × 35 cm",
+   "material": "Stainless steel",
+   "note": "Termasuk 2 burner gel",
+   "description": "Penghangat makanan bertutup untuk prasmanan agar hidangan tetap hangat sepanjang acara.",
+   "art": "chafing",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "buffetset",
+   "code": "TW-05",
+   "name": "Peralatan Buffet",
+   "category_id": "tableware",
+   "price": 150000,
+   "unit": "set",
+   "min_order": 1,
+   "stock_total": 30,
+   "status": "ok",
+   "popularity": 64,
+   "dimensions": "Untuk 1 meja prasmanan",
+   "material": "Stainless dan keramik",
+   "note": "1 set: tray, sendok saji, capit, rak kue bertingkat",
+   "description": "Perlengkapan saji untuk satu meja prasmanan, dari sendok saji sampai rak kue bertingkat.",
+   "art": "buffetset",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "catering",
+   "code": "TW-06",
+   "name": "Peralatan Catering",
+   "category_id": "tableware",
+   "price": 450000,
+   "unit": "paket",
+   "min_order": 1,
+   "stock_total": 8,
+   "status": "low",
+   "popularity": 52,
+   "dimensions": "Untuk sekitar 200 porsi",
+   "material": "Aluminium dan stainless",
+   "note": "1 paket: 2 dandang, 2 kompor, wajan besar, rak piring",
+   "description": "Paket dapur lapangan untuk tim katering yang memasak di lokasi acara.",
+   "art": "catering",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "panggung",
+   "code": "SP-01",
+   "name": "Panggung",
+   "category_id": "stage",
+   "price": 60000,
+   "unit": "m²",
+   "min_order": 12,
+   "stock_total": 400,
+   "status": "ok",
+   "popularity": 90,
+   "dimensions": "Modul 1,22 × 2,44 m, tinggi 40 sampai 100 cm",
+   "material": "Rangka besi, top multipleks 18 mm",
+   "note": "Termasuk karpet panggung dan tangga",
+   "description": "Panggung modular yang tingginya bisa disesuaikan, untuk pelaminan, band, dan seminar.",
+   "art": "panggung",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "lighting",
+   "code": "SP-02",
+   "name": "Lighting",
+   "category_id": "stage",
+   "price": 1200000,
+   "unit": "paket",
+   "min_order": 1,
+   "stock_total": 8,
+   "status": "ok",
+   "popularity": 78,
+   "dimensions": "8 PAR LED dan 2 moving head",
+   "material": "Lampu LED, kontrol DMX",
+   "note": "Termasuk operator selama acara",
+   "description": "Paket tata cahaya untuk panggung dan dekorasi, dioperasikan oleh lighting operator kami.",
+   "art": "lighting",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "sound",
+   "code": "SP-03",
+   "name": "Sound System",
+   "category_id": "stage",
+   "price": 3500000,
+   "unit": "paket",
+   "min_order": 1,
+   "stock_total": 6,
+   "status": "ok",
+   "popularity": 92,
+   "dimensions": "5.000 watt, untuk 300 sampai 500 tamu",
+   "material": "Speaker aktif, mixer digital 16 channel",
+   "note": "Termasuk 4 mic wireless dan operator",
+   "description": "Sistem suara jernih untuk resepsi, seminar, dan konser kecil, lengkap dengan operator.",
+   "art": "sound",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "led",
+   "code": "SP-04",
+   "name": "LED Screen",
+   "category_id": "stage",
+   "price": 450000,
+   "unit": "m²",
+   "min_order": 8,
+   "stock_total": 120,
+   "status": "low",
+   "popularity": 81,
+   "dimensions": "Modul 50 × 50 cm, pitch P3.9",
+   "material": "LED indoor dan outdoor",
+   "note": "Termasuk video processor dan operator",
+   "description": "Layar LED modular untuk materi presentasi, live camera, dan visual panggung.",
+   "art": "led",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "truss",
+   "code": "SP-05",
+   "name": "Truss",
+   "category_id": "stage",
+   "price": 50000,
+   "unit": "meter",
+   "min_order": 6,
+   "stock_total": 400,
+   "status": "ok",
+   "popularity": 68,
+   "dimensions": "Penampang 30 × 30 cm",
+   "material": "Aluminium",
+   "note": "Model ground support dan gawang",
+   "description": "Rangka aluminium untuk menggantung lampu, banner, dan layar di atas panggung.",
+   "art": "truss",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "backdrop",
+   "code": "SP-06",
+   "name": "Backdrop",
+   "category_id": "stage",
+   "price": 750000,
+   "unit": "unit",
+   "min_order": 1,
+   "stock_total": 15,
+   "status": "ok",
+   "popularity": 73,
+   "dimensions": "6 × 3 m",
+   "material": "Rangka besi, kain atau cetak banner",
+   "note": "Desain cetak dari klien",
+   "description": "Rangka backdrop untuk panggung, photo booth, dan area konferensi pers.",
+   "art": "backdrop",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "karpet",
+   "code": "DS-01",
+   "name": "Karpet",
+   "category_id": "dekorasi",
+   "price": 10000,
+   "unit": "m²",
+   "min_order": 20,
+   "stock_total": 3000,
+   "status": "ok",
+   "popularity": 75,
+   "dimensions": "Lebar 2 m, tebal 3 mm",
+   "material": "Karpet polyester",
+   "note": "Warna merah, abu-abu, atau hijau",
+   "description": "Karpet untuk jalur tamu, pelaminan, dan lantai area pameran.",
+   "art": "karpet",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "flower",
+   "code": "DS-02",
+   "name": "Standing Flower",
+   "category_id": "dekorasi",
+   "price": 150000,
+   "unit": "unit",
+   "min_order": 2,
+   "stock_total": 60,
+   "status": "ok",
+   "popularity": 69,
+   "dimensions": "Tinggi 160 cm",
+   "material": "Stand besi, bunga artificial",
+   "note": "Tema warna bisa disesuaikan",
+   "description": "Rangkaian bunga berdiri untuk pintu masuk, panggung, dan jalur pengantin.",
+   "art": "flower",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "partisi",
+   "code": "DS-03",
+   "name": "Partisi",
+   "category_id": "dekorasi",
+   "price": 60000,
+   "unit": "unit",
+   "min_order": 4,
+   "stock_total": 300,
+   "status": "ok",
+   "popularity": 55,
+   "dimensions": "100 × 250 cm per panel",
+   "material": "Rangka aluminium, panel putih",
+   "note": "Sistem booth pameran standar",
+   "description": "Panel penyekat untuk booth pameran, ruang ganti, dan area backstage.",
+   "art": "partisi",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "podium",
+   "code": "DS-04",
+   "name": "Podium",
+   "category_id": "dekorasi",
+   "price": 250000,
+   "unit": "unit",
+   "min_order": 1,
+   "stock_total": 10,
+   "status": "ok",
+   "popularity": 60,
+   "dimensions": "60 × 45 × 115 cm",
+   "material": "Kayu finishing duco",
+   "note": "Bisa ditempel logo acara",
+   "description": "Mimbar untuk sambutan, wisuda, dan acara resmi instansi.",
+   "art": "podium",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "rope",
+   "code": "DS-05",
+   "name": "Rope Barrier",
+   "category_id": "dekorasi",
+   "price": 40000,
+   "unit": "set",
+   "min_order": 4,
+   "stock_total": 120,
+   "status": "ok",
+   "popularity": 57,
+   "dimensions": "Tiang 95 cm, tali 150 cm",
+   "material": "Tiang stainless warna emas, tali beludru",
+   "note": "1 set: 1 tiang dan 1 tali",
+   "description": "Pembatas antrean dan jalur VIP yang rapi untuk registrasi dan karpet merah.",
+   "art": "rope",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "ornamen",
+   "code": "DS-06",
+   "name": "Ornamen Dekorasi",
+   "category_id": "dekorasi",
+   "price": 500000,
+   "unit": "paket",
+   "min_order": 1,
+   "stock_total": 10,
+   "status": "low",
+   "popularity": 50,
+   "dimensions": "Untuk area sekitar 100 m²",
+   "material": "Lampion, lampu hias, kain",
+   "note": "Isi paket bisa disesuaikan tema",
+   "description": "Paket ornamen gantung dan lampu hias untuk mempercantik tenda dan taman.",
+   "art": "ornamen",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "kipas",
+   "code": "AE-01",
+   "name": "Kipas Angin",
+   "category_id": "tambahan",
+   "price": 150000,
+   "unit": "unit",
+   "min_order": 2,
+   "stock_total": 60,
+   "status": "ok",
+   "popularity": 71,
+   "dimensions": "Misty fan, diameter 75 cm",
+   "material": "Rangka besi, tangki air 40 liter",
+   "note": "Termasuk kabel roll 10 m",
+   "description": "Kipas dengan semburan uap air halus untuk menyejukkan tenda dan area outdoor.",
+   "art": "kipas",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "ac",
+   "code": "AE-02",
+   "name": "AC Portable",
+   "category_id": "tambahan",
+   "price": 1500000,
+   "unit": "unit",
+   "min_order": 1,
+   "stock_total": 20,
+   "status": "low",
+   "popularity": 77,
+   "dimensions": "5 PK, 90 × 70 × 190 cm",
+   "material": "Unit standing beroda",
+   "note": "Butuh daya listrik sekitar 5.000 watt per unit",
+   "description": "AC berdaya besar untuk tenda tertutup dan ruang VIP. Kebutuhan listriknya kami bantu hitung.",
+   "art": "ac",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "genset",
+   "code": "AE-03",
+   "name": "Genset",
+   "category_id": "tambahan",
+   "price": 2500000,
+   "unit": "unit",
+   "min_order": 1,
+   "stock_total": 8,
+   "status": "ok",
+   "popularity": 83,
+   "dimensions": "20 kVA silent",
+   "material": "Mesin diesel kedap suara",
+   "note": "Termasuk operator dan solar 8 jam",
+   "description": "Sumber listrik cadangan atau utama untuk acara outdoor, lengkap dengan operator.",
+   "art": "genset",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "ht",
+   "code": "AE-04",
+   "name": "HT",
+   "category_id": "tambahan",
+   "price": 50000,
+   "unit": "unit",
+   "min_order": 4,
+   "stock_total": 80,
+   "status": "ok",
+   "popularity": 54,
+   "dimensions": "Jangkauan sekitar 3 km",
+   "material": "Handy talky UHF",
+   "note": "Termasuk earpiece dan charger",
+   "description": "Alat komunikasi panitia dan kru agar koordinasi di lapangan lancar.",
+   "art": "ht",
+   "image_url": null,
+   "is_active": true
+  },
+  {
+   "id": "pendukung",
+   "code": "AE-05",
+   "name": "Peralatan Pendukung Lainnya",
+   "category_id": "tambahan",
+   "price": 200000,
+   "unit": "paket",
+   "min_order": 1,
+   "stock_total": 20,
+   "status": "ok",
+   "popularity": 48,
+   "dimensions": "Menyesuaikan kebutuhan",
+   "material": "Kabel roll, terminal, lampu kerja",
+   "note": "Isi paket dikonfirmasi oleh admin",
+   "description": "Kabel roll, terminal listrik, lampu kerja, dan perlengkapan kecil lain yang sering terlupa.",
+   "art": "pendukung",
+   "image_url": null,
+   "is_active": true
+  }
+ ],
+ "projects": [
+  {
+   "id": "resepsi-taman",
+   "name": "Resepsi Dinda dan Arga",
+   "event_type": "Wedding Event",
+   "location": "Bogor",
+   "year": 2026,
+   "description": "Resepsi taman untuk sekitar 500 tamu dengan tenda roder 20 × 30 m, pelaminan, dan jalur karpet merah. Kru memasang tenda sehari sebelumnya dan membongkar malam setelah acara.",
+   "scene": {
+    "sky": "dusk",
+    "venue": "roder",
+    "stage": {
+     "bd": "flower"
+    },
+    "seating": "round",
+    "carpet": true,
+    "lights": true,
+    "flowers": true,
+    "center": true,
+    "trees": "both",
+    "seed": 3
+   },
+   "aspect": "4/3",
+   "image_url": null,
+   "published": true,
+   "sort": 1,
+   "items": [
+    {
+     "product_id": "roder",
+     "qty_label": "600 m²"
+    },
+    {
+     "product_id": "round",
+     "qty_label": "50 unit"
+    },
+    {
+     "product_id": "tiffany",
+     "qty_label": "420 unit"
+    },
+    {
+     "product_id": "panggung",
+     "qty_label": "24 m²"
+    },
+    {
+     "product_id": "sound",
+     "qty_label": "1 paket"
+    },
+    {
+     "product_id": "lighting",
+     "qty_label": "1 paket"
+    },
+    {
+     "product_id": "karpet",
+     "qty_label": "60 m²"
+    },
+    {
+     "product_id": "flower",
+     "qty_label": "6 unit"
+    }
+   ]
+  },
+  {
+   "id": "gala-dinner",
+   "name": "Gala Dinner Akhir Tahun",
+   "event_type": "Corporate Event",
+   "location": "Jakarta Selatan",
+   "year": 2025,
+   "description": "Gala dinner 300 karyawan dengan layar LED 6 × 4 m, truss gawang, dan tata cahaya panggung untuk sesi penghargaan.",
+   "scene": {
+    "sky": "night",
+    "venue": "ballroom",
+    "stage": {
+     "led": true,
+     "truss": true
+    },
+    "beams": true,
+    "seating": "round",
+    "seed": 8
+   },
+   "aspect": "3/4",
+   "image_url": null,
+   "published": true,
+   "sort": 2,
+   "items": [
+    {
+     "product_id": "led",
+     "qty_label": "24 m²"
+    },
+    {
+     "product_id": "truss",
+     "qty_label": "30 meter"
+    },
+    {
+     "product_id": "lighting",
+     "qty_label": "2 paket"
+    },
+    {
+     "product_id": "sound",
+     "qty_label": "1 paket"
+    },
+    {
+     "product_id": "round",
+     "qty_label": "38 unit"
+    },
+    {
+     "product_id": "tiffany",
+     "qty_label": "300 unit"
+    },
+    {
+     "product_id": "panggung",
+     "qty_label": "32 m²"
+    }
+   ]
+  },
+  {
+   "id": "pameran-umkm",
+   "name": "Pameran Produk UMKM",
+   "event_type": "Exhibition",
+   "location": "Bandung",
+   "year": 2026,
+   "description": "Pameran tiga hari dengan 40 booth tenda bazar, jalur pengunjung berkarpet, dan listrik cadangan untuk seluruh stand.",
+   "scene": {
+    "sky": "day",
+    "venue": "open",
+    "seating": "bazar",
+    "trees": "both",
+    "seed": 12
+   },
+   "aspect": "1/1",
+   "image_url": null,
+   "published": true,
+   "sort": 3,
+   "items": [
+    {
+     "product_id": "bazar",
+     "qty_label": "40 unit"
+    },
+    {
+     "product_id": "square",
+     "qty_label": "40 unit"
+    },
+    {
+     "product_id": "futura",
+     "qty_label": "80 unit"
+    },
+    {
+     "product_id": "karpet",
+     "qty_label": "200 m²"
+    },
+    {
+     "product_id": "genset",
+     "qty_label": "1 unit"
+    },
+    {
+     "product_id": "ht",
+     "qty_label": "10 unit"
+    }
+   ]
+  },
+  {
+   "id": "ultah-17",
+   "name": "Pesta Ulang Tahun ke-17",
+   "event_type": "Birthday Party",
+   "location": "Tangerang Selatan",
+   "year": 2025,
+   "description": "Pesta di halaman rumah untuk 120 tamu dengan tiga tenda sarnafil, meja keluarga, dan sound system untuk hiburan.",
+   "scene": {
+    "sky": "day",
+    "venue": "sarnafil",
+    "seating": "square",
+    "balloons": true,
+    "seed": 21
+   },
+   "aspect": "4/3",
+   "image_url": null,
+   "published": true,
+   "sort": 4,
+   "items": [
+    {
+     "product_id": "sarnafil",
+     "qty_label": "3 unit"
+    },
+    {
+     "product_id": "square",
+     "qty_label": "12 unit"
+    },
+    {
+     "product_id": "futura",
+     "qty_label": "120 unit"
+    },
+    {
+     "product_id": "sound",
+     "qty_label": "1 paket"
+    },
+    {
+     "product_id": "backdrop",
+     "qty_label": "1 unit"
+    }
+   ]
+  },
+  {
+   "id": "festival-musik",
+   "name": "Festival Musik Lapangan",
+   "event_type": "Outdoor Event",
+   "location": "Bekasi",
+   "year": 2026,
+   "description": "Panggung utama 12 × 8 m dengan rangka truss, layar LED, dan tiga genset untuk festival musik sehari penuh.",
+   "scene": {
+    "sky": "night",
+    "venue": "open",
+    "stage": {
+     "led": true,
+     "truss": true,
+     "big": true
+    },
+    "beams": true,
+    "seating": "none",
+    "rope": true,
+    "seed": 4
+   },
+   "aspect": "4/5",
+   "image_url": null,
+   "published": true,
+   "sort": 5,
+   "items": [
+    {
+     "product_id": "panggung",
+     "qty_label": "96 m²"
+    },
+    {
+     "product_id": "truss",
+     "qty_label": "60 meter"
+    },
+    {
+     "product_id": "led",
+     "qty_label": "32 m²"
+    },
+    {
+     "product_id": "sound",
+     "qty_label": "2 paket"
+    },
+    {
+     "product_id": "lighting",
+     "qty_label": "3 paket"
+    },
+    {
+     "product_id": "genset",
+     "qty_label": "3 unit"
+    },
+    {
+     "product_id": "rope",
+     "qty_label": "20 set"
+    }
+   ]
+  },
+  {
+   "id": "rakerda",
+   "name": "Rapat Kerja Daerah",
+   "event_type": "Government Event",
+   "location": "Depok",
+   "year": 2025,
+   "description": "Rapat kerja 400 peserta di tenda roder ber-AC dengan panggung, podium, dan backdrop merah putih.",
+   "scene": {
+    "sky": "day",
+    "venue": "roder",
+    "stage": {
+     "bd": "redwhite",
+     "podium": true
+    },
+    "seating": "theater",
+    "seed": 9
+   },
+   "aspect": "16/11",
+   "image_url": null,
+   "published": true,
+   "sort": 6,
+   "items": [
+    {
+     "product_id": "roder",
+     "qty_label": "450 m²"
+    },
+    {
+     "product_id": "futura",
+     "qty_label": "400 unit"
+    },
+    {
+     "product_id": "panggung",
+     "qty_label": "24 m²"
+    },
+    {
+     "product_id": "podium",
+     "qty_label": "1 unit"
+    },
+    {
+     "product_id": "backdrop",
+     "qty_label": "1 unit"
+    },
+    {
+     "product_id": "sound",
+     "qty_label": "1 paket"
+    },
+    {
+     "product_id": "ac",
+     "qty_label": "6 unit"
+    },
+    {
+     "product_id": "genset",
+     "qty_label": "2 unit"
+    }
+   ]
+  },
+  {
+   "id": "private-dinner",
+   "name": "Private Dinner di Taman",
+   "event_type": "Private Party",
+   "location": "Jakarta Pusat",
+   "year": 2026,
+   "description": "Makan malam keluarga untuk 24 tamu di meja panjang dengan kursi kayu crossback, lampu gantung, dan kipas misty.",
+   "scene": {
+    "sky": "night",
+    "venue": "open",
+    "seating": "long",
+    "lights": true,
+    "trees": "both",
+    "seed": 15
+   },
+   "aspect": "1/1",
+   "image_url": null,
+   "published": true,
+   "sort": 7,
+   "items": [
+    {
+     "product_id": "crossback",
+     "qty_label": "24 unit"
+    },
+    {
+     "product_id": "square",
+     "qty_label": "6 unit"
+    },
+    {
+     "product_id": "ornamen",
+     "qty_label": "1 paket"
+    },
+    {
+     "product_id": "kipas",
+     "qty_label": "2 unit"
+    },
+    {
+     "product_id": "gelas",
+     "qty_label": "100 pcs"
+    },
+    {
+     "product_id": "piring",
+     "qty_label": "100 pcs"
+    }
+   ]
+  },
+  {
+   "id": "akad-rumah",
+   "name": "Akad Nikah di Rumah",
+   "event_type": "Wedding Event",
+   "location": "Bekasi",
+   "year": 2026,
+   "description": "Akad nikah dan resepsi kecil di halaman rumah dengan tenda dekorasi, plafon kain, dan meja bundar untuk 150 tamu.",
+   "scene": {
+    "sky": "day",
+    "venue": "deco",
+    "stage": {
+     "bd": "flower"
+    },
+    "seating": "round",
+    "carpet": true,
+    "flowers": true,
+    "center": true,
+    "seed": 17
+   },
+   "aspect": "3/4",
+   "image_url": null,
+   "published": true,
+   "sort": 8,
+   "items": [
+    {
+     "product_id": "dekorasi",
+     "qty_label": "120 m²"
+    },
+    {
+     "product_id": "round",
+     "qty_label": "15 unit"
+    },
+    {
+     "product_id": "tiffany",
+     "qty_label": "150 unit"
+    },
+    {
+     "product_id": "flower",
+     "qty_label": "4 unit"
+    },
+    {
+     "product_id": "karpet",
+     "qty_label": "30 m²"
+    },
+    {
+     "product_id": "sound",
+     "qty_label": "1 paket"
+    }
+   ]
+  },
+  {
+   "id": "launching",
+   "name": "Peluncuran Produk",
+   "event_type": "Corporate Event",
+   "location": "Surabaya",
+   "year": 2026,
+   "description": "Peluncuran produk untuk 250 undangan media dan mitra, dengan layar LED lebar, truss, dan tata cahaya bergerak.",
+   "scene": {
+    "sky": "night",
+    "venue": "ballroom",
+    "stage": {
+     "led": true,
+     "truss": true
+    },
+    "beams": true,
+    "seating": "theater",
+    "seed": 6
+   },
+   "aspect": "4/3",
+   "image_url": null,
+   "published": true,
+   "sort": 9,
+   "items": [
+    {
+     "product_id": "led",
+     "qty_label": "30 m²"
+    },
+    {
+     "product_id": "truss",
+     "qty_label": "36 meter"
+    },
+    {
+     "product_id": "lighting",
+     "qty_label": "2 paket"
+    },
+    {
+     "product_id": "sound",
+     "qty_label": "1 paket"
+    },
+    {
+     "product_id": "tiffany",
+     "qty_label": "250 unit"
+    },
+    {
+     "product_id": "panggung",
+     "qty_label": "40 m²"
+    }
+   ]
+  },
+  {
+   "id": "bazar-ramadan",
+   "name": "Bazar Ramadan Kampus",
+   "event_type": "Exhibition",
+   "location": "Yogyakarta",
+   "year": 2026,
+   "description": "Bazar sore hingga malam selama sepekan dengan 30 tenda, lampu hias di sepanjang jalur, dan genset untuk seluruh area.",
+   "scene": {
+    "sky": "dusk",
+    "venue": "open",
+    "seating": "bazar",
+    "lights": true,
+    "seed": 30
+   },
+   "aspect": "16/11",
+   "image_url": null,
+   "published": true,
+   "sort": 10,
+   "items": [
+    {
+     "product_id": "bazar",
+     "qty_label": "30 unit"
+    },
+    {
+     "product_id": "ornamen",
+     "qty_label": "2 paket"
+    },
+    {
+     "product_id": "genset",
+     "qty_label": "1 unit"
+    },
+    {
+     "product_id": "karpet",
+     "qty_label": "120 m²"
+    }
+   ]
+  }
+ ],
+ "posts": [
+  {
+   "id": "hitung-kursi-meja",
+   "title": "Cara menghitung kebutuhan kursi dan meja untuk resepsi",
+   "category": "Panduan Memilih Peralatan Pesta",
+   "published_at": "2026-12-02",
+   "read_minutes": 4,
+   "excerpt": "Rumus sederhana dari jumlah tamu ke jumlah meja bundar, kursi cadangan, dan ruang gerak.",
+   "body": "Mulailah dari jumlah tamu yang diperkirakan hadir, bukan jumlah undangan. Untuk resepsi dengan meja bundar 150 cm, hitung 8 kursi per meja agar tamu duduk lega. Contohnya, 400 tamu dibagi 8 menghasilkan 50 meja.\n\nTambahkan cadangan sekitar 10 persen untuk kursi, karena tamu sering datang bersama anak atau kerabat. Sediakan juga beberapa meja kecil untuk keluarga inti dan penerima tamu.\n\nSisakan jarak sekitar 1,5 meter antarmeja agar pramusaji bisa lewat. Satu meja bundar beserta kursinya membutuhkan area kira-kira 3 × 3 meter. Kirimkan denah lokasi kepada kami dan kami bantu menyusun tata letaknya.",
+   "thumb": {
+    "v": [
+     [
+      "tiffany",
+      14,
+      74,
+      176
+     ],
+     [
+      "tiffany",
+      290,
+      74,
+      176
+     ],
+     [
+      "round",
+      110,
+      34,
+      260
+     ]
+    ]
+   },
+   "image_url": null,
+   "related": [
+    "round",
+    "tiffany",
+    "futura"
+   ],
+   "published": true
+  },
+  {
+   "id": "roder-atau-sarnafil",
+   "title": "Tenda roder atau sarnafil: mana yang cocok untuk acara Anda?",
+   "category": "Panduan Memilih Peralatan Pesta",
+   "published_at": "2026-11-24",
+   "read_minutes": 5,
+   "excerpt": "Perbedaan dua jenis tenda paling populer dari sisi ukuran area, tampilan, dan biaya.",
+   "body": "Tenda roder memakai rangka aluminium dengan bentang lebar tanpa tiang di tengah. Area di dalamnya bebas ditata, sehingga cocok untuk resepsi, gala dinner, dan pameran berskala besar.\n\nTenda sarnafil berbentuk modul persegi, umumnya 3 × 3 sampai 5 × 5 meter, dan bisa disusun berderet. Pemasangannya cepat dan biayanya lebih ringan untuk halaman rumah atau area yang tidak beraturan.\n\nSebagai patokan, pilih roder bila tamu lebih dari 300 orang atau Anda butuh satu ruang besar tanpa tiang. Pilih sarnafil bila lokasinya halaman rumah, jalan lingkungan, atau lapangan kecil.",
+   "thumb": {
+    "v": [
+     [
+      "sarnafil",
+      0,
+      74,
+      220
+     ],
+     [
+      "roder",
+      170,
+      24,
+      300
+     ]
+    ]
+   },
+   "image_url": null,
+   "related": [
+    "roder",
+    "sarnafil",
+    "kerucut"
+   ],
+   "published": true
+  },
+  {
+   "id": "checklist-h7",
+   "title": "Checklist H-7 sebelum hari pernikahan",
+   "category": "Tips Wedding",
+   "published_at": "2026-11-11",
+   "read_minutes": 4,
+   "excerpt": "Hal-hal yang perlu dipastikan bersama vendor seminggu sebelum acara supaya hari H berjalan tenang.",
+   "body": "Konfirmasi ulang jumlah tamu final ke semua vendor, termasuk penyedia kursi, meja, dan katering. Perubahan di minggu terakhir paling mudah ditangani bila disampaikan sekaligus.\n\nPastikan jadwal pengiriman dan pemasangan. Tenda dan panggung biasanya dipasang H-1, sedangkan dekorasi dan tata meja dikerjakan pagi hari H. Tunjuk satu anggota keluarga sebagai penghubung dengan kru di lokasi.\n\nCek juga kebutuhan listrik. Sound system, lighting, dan katering bisa membutuhkan daya lebih besar dari listrik rumah, sehingga genset perlu dipesan sejak awal.",
+   "thumb": {
+    "scene": {
+     "sky": "day",
+     "venue": "deco",
+     "stage": {
+      "bd": "flower"
+     },
+     "seating": "round",
+     "carpet": true,
+     "flowers": true,
+     "center": true,
+     "seed": 2
+    }
+   },
+   "image_url": null,
+   "related": [
+    "dekorasi",
+    "tiffany",
+    "flower"
+   ],
+   "published": true
+  },
+  {
+   "id": "gala-dinner-300",
+   "title": "Menyiapkan gala dinner perusahaan untuk 300 tamu",
+   "category": "Tips Corporate Event",
+   "published_at": "2026-10-28",
+   "read_minutes": 6,
+   "excerpt": "Dari tata panggung, layar LED, hingga alur tamu: hal-hal yang membuat acara perusahaan terlihat rapi.",
+   "body": "Tentukan dulu format acara: apakah ada presentasi, penghargaan, atau hiburan band. Format ini menentukan ukuran panggung, kebutuhan layar LED, dan jumlah mic.\n\nUntuk 300 tamu dengan meja bundar, siapkan sekitar 38 meja. Letakkan meja direksi di tengah depan panggung dan pastikan setiap meja bisa melihat layar tanpa terhalang tiang truss.\n\nJadwalkan gladi bersih bersama operator sound dan lighting. Gladi singkat dua jam sebelum tamu datang mencegah sebagian besar masalah teknis.",
+   "thumb": {
+    "scene": {
+     "sky": "night",
+     "venue": "ballroom",
+     "stage": {
+      "led": true,
+      "truss": true
+     },
+     "beams": true,
+     "seating": "round",
+     "seed": 8
+    }
+   },
+   "image_url": null,
+   "related": [
+    "led",
+    "sound",
+    "round"
+   ],
+   "published": true
+  },
+  {
+   "id": "ide-pintu-masuk",
+   "title": "Lima ide dekorasi pintu masuk yang berkesan",
+   "category": "Inspirasi Dekorasi",
+   "published_at": "2026-10-15",
+   "read_minutes": 3,
+   "excerpt": "Kesan pertama tamu dimulai dari pintu masuk. Lima kombinasi sederhana dari peralatan yang mudah disewa.",
+   "body": "Karpet merah dengan rope barrier di kedua sisi memberi kesan formal untuk acara perusahaan dan malam penghargaan.\n\nUntuk pernikahan, pasang sepasang standing flower di awal jalur tamu dan satu pasang lagi di depan pelaminan. Tenda kerucut kecil di pintu masuk membuat area penyambutan terlihat istimewa, sementara lampion dan lampu hias di sepanjang jalur cocok untuk acara malam di taman.\n\nTerakhir, backdrop berlogo di area registrasi sekaligus berfungsi sebagai tempat foto bagi tamu.",
+   "thumb": {
+    "v": [
+     [
+      "flower",
+      140,
+      56,
+      200
+     ],
+     [
+      "karpet",
+      0,
+      80,
+      250
+     ],
+     [
+      "rope",
+      250,
+      84,
+      230
+     ]
+    ]
+   },
+   "image_url": null,
+   "related": [
+    "karpet",
+    "rope",
+    "flower",
+    "kerucut"
+   ],
+   "published": true
+  },
+  {
+   "id": "listrik-outdoor",
+   "title": "Menghitung kebutuhan listrik acara outdoor",
+   "category": "Tips Mengadakan Event",
+   "published_at": "2026-09-30",
+   "read_minutes": 5,
+   "excerpt": "Cara memperkirakan kapasitas genset dari daftar peralatan yang akan dipakai.",
+   "body": "Daftar semua peralatan yang membutuhkan listrik beserta dayanya: sound system, lighting, layar LED, AC, kipas, dan peralatan katering. Angka daya biasanya tercantum di label atau spesifikasi alat.\n\nJumlahkan seluruh daya, lalu tambahkan cadangan sekitar 25 persen. Sebagai gambaran, sound 5.000 watt, lighting 3.000 watt, dan dua AC 5 PK sudah mencapai sekitar 18.000 watt. Dengan cadangan, kebutuhannya sekitar 22.500 watt, sehingga genset 30 kVA lebih aman dibanding 20 kVA.\n\nPisahkan jalur listrik sound system dari AC dan katering agar suara tidak berdengung. Operator genset kami mengatur pembagian beban di lokasi.",
+   "thumb": {
+    "v": [
+     [
+      "genset",
+      0,
+      74,
+      260
+     ],
+     [
+      "kipas",
+      236,
+      30,
+      240
+     ]
+    ]
+   },
+   "image_url": null,
+   "related": [
+    "genset",
+    "ac",
+    "pendukung"
+   ],
+   "published": true
+  },
+  {
+   "id": "kapan-memesan",
+   "title": "Kapan sebaiknya memesan peralatan event?",
+   "category": "Informasi Event Industry",
+   "published_at": "2026-09-16",
+   "read_minutes": 3,
+   "excerpt": "Musim ramai acara membuat stok cepat habis. Ini patokan waktu pemesanan untuk tiap jenis peralatan.",
+   "body": "Permintaan peralatan event biasanya memuncak di akhir pekan, musim pernikahan, dan menjelang akhir tahun ketika banyak perusahaan menggelar acara.\n\nUntuk kursi dan meja standar, pemesanan dua sampai tiga minggu sebelumnya umumnya cukup. Tenda roder, layar LED, dan kursi kayu crossback sebaiknya dipesan satu sampai dua bulan sebelumnya karena jumlahnya terbatas.\n\nMengirim permintaan penawaran lebih awal tidak mengikat. Admin mengecek ketersediaan dan Anda masih bisa menyesuaikan jumlah sampai booking dikonfirmasi.",
+   "thumb": {
+    "v": [
+     [
+      "led",
+      10,
+      40,
+      260
+     ],
+     [
+      "truss",
+      250,
+      50,
+      220
+     ]
+    ]
+   },
+   "image_url": null,
+   "related": [
+    "roder",
+    "led",
+    "crossback"
+   ],
+   "published": true
+  }
+ ],
+ "jobs": [
+  {
+   "id": 1,
+   "title": "Staf Gudang dan Quality Control",
+   "division": "Operasional",
+   "location": "Jakarta Timur",
+   "job_type": "Penuh waktu",
+   "description": "Mengecek, membersihkan, dan memberi label peralatan sebelum dan sesudah acara.",
+   "requirements": [
+    "Teliti dan terbiasa bekerja fisik",
+    "Bersedia bekerja dengan sistem shift",
+    "Pengalaman di gudang menjadi nilai tambah"
+   ],
+   "active": true,
+   "sort": 1
+  },
+  {
+   "id": 2,
+   "title": "Kru Instalasi Tenda dan Panggung",
+   "division": "Operasional",
+   "location": "Jabodetabek",
+   "job_type": "Penuh waktu",
+   "description": "Memasang dan membongkar tenda roder, tenda sarnafil, dan panggung modular sesuai denah acara.",
+   "requirements": [
+    "Sehat jasmani dan siap bekerja malam serta akhir pekan",
+    "Mampu bekerja di ketinggian dengan alat keselamatan",
+    "Bisa bekerja dalam tim"
+   ],
+   "active": true,
+   "sort": 2
+  },
+  {
+   "id": 3,
+   "title": "Driver Truk",
+   "division": "Logistik",
+   "location": "Jakarta Timur",
+   "job_type": "Penuh waktu",
+   "description": "Mengantar dan menjemput peralatan ke lokasi acara sesuai surat jalan.",
+   "requirements": [
+    "SIM B1 aktif",
+    "Memahami rute Jabodetabek",
+    "Pengalaman mengemudi truk minimal 2 tahun"
+   ],
+   "active": true,
+   "sort": 3
+  },
+  {
+   "id": 4,
+   "title": "Teknisi Sound dan Lighting",
+   "division": "Produksi",
+   "location": "Jakarta Timur",
+   "job_type": "Penuh waktu",
+   "description": "Menyiapkan, mengoperasikan, dan merawat sound system serta lighting selama acara.",
+   "requirements": [
+    "Menguasai mixer digital dan kontrol DMX",
+    "Pengalaman di acara live minimal 2 tahun",
+    "Siap bekerja sesuai jadwal acara"
+   ],
+   "active": true,
+   "sort": 4
+  },
+  {
+   "id": 5,
+   "title": "Admin Sales dan Quotation",
+   "division": "Penjualan",
+   "location": "Jakarta Timur",
+   "job_type": "Penuh waktu",
+   "description": "Menerima permintaan penawaran, mengecek stok dan jadwal, lalu menyusun quotation untuk klien.",
+   "requirements": [
+    "Rapi mengelola spreadsheet",
+    "Komunikatif melalui WhatsApp dan email",
+    "Pengalaman di bidang event menjadi nilai tambah"
+   ],
+   "active": true,
+   "sort": 5
+  },
+  {
+   "id": 6,
+   "title": "Kru Event Harian",
+   "division": "Operasional",
+   "location": "Jabodetabek",
+   "job_type": "Harian lepas",
+   "description": "Membantu penataan kursi, meja, dan dekorasi pada hari acara.",
+   "requirements": [
+    "Usia minimal 18 tahun",
+    "Bersedia dihubungi sesuai jadwal acara"
+   ],
+   "active": true,
+   "sort": 6
+  }
+ ],
+ "generalTerms": [
+  "Harga sewa berlaku per hari pemakaian. Sewa lebih dari 3 hari mendapat penawaran khusus.",
+  "Booking terkonfirmasi setelah quotation disetujui dan uang muka 50% diterima.",
+  "Pelunasan paling lambat saat peralatan tiba di lokasi.",
+  "Biaya pengiriman dan instalasi dihitung terpisah sesuai lokasi acara.",
+  "Kerusakan atau kehilangan di luar pemakaian wajar menjadi tanggung jawab penyewa."
+ ],
+ "eventTypes": [
+  "Wedding Event",
+  "Corporate Event",
+  "Exhibition",
+  "Birthday Party",
+  "Outdoor Event",
+  "Government Event",
+  "Private Party"
+ ],
+ "blogCategories": [
+  "Tips Mengadakan Event",
+  "Tips Wedding",
+  "Tips Corporate Event",
+  "Panduan Memilih Peralatan Pesta",
+  "Inspirasi Dekorasi",
+  "Informasi Event Industry"
+ ]
+}
