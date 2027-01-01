@@ -2,6 +2,7 @@ import Link from 'next/link'
 import { Footer } from '@/components/site/Footer'
 import { Navbar, type MenuData } from '@/components/site/Navbar'
 import { RequestProvider } from '@/components/site/RequestProvider'
+import { ShareBar } from '@/components/site/ShareBar'
 import { BLOG_CATEGORIES, getCategories, getPosts, getProducts } from '@/lib/data'
 import { ANNOUNCEMENT } from '@/lib/site'
 
@@ -24,6 +25,7 @@ export default async function SiteLayout({ children }: { children: React.ReactNo
       )}
       <Navbar menu={menu} />
       <main id="main">{children}</main>
+      <ShareBar />
       <Footer categories={categories} />
     </RequestProvider>
   )
