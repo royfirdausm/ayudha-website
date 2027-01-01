@@ -42,6 +42,39 @@ const CLIENTS: [string, React.CSSProperties, string?][] = [
   ['Nirmala Institute', { fontWeight: 700 }],
 ]
 
+const FAQS: [string, string][] = [
+  [
+    'Berapa harga sewa alat pesta di Ayudha Event Bandung?',
+    'Harga sewa bervariasi tergantung jenis peralatan, mulai dari Rp10.000/unit untuk Kursi Susun, Rp50.000/unit untuk Kursi Tiffany, Rp75.000/m² untuk Tenda Roders, hingga paket Sound System, Panggung Rigging, dan Genset. Daftar harga lengkap dapat dilihat dan diunduh dalam format PDF di halaman Katalog Peralatan (/peralatan).',
+  ],
+  [
+    'Apakah Ayudha Event melayani pengiriman ke seluruh Kota Bandung, Kab. Bandung, dan Cimahi?',
+    'Ya. Gudang kami berlokasi di Jl. Rancamalang No.31, Margaasih, Kab. Bandung, dan melayani pengiriman serta pemasangan ke seluruh 30 kecamatan Kota Bandung, 31 kecamatan Kabupaten Bandung, Kota Cimahi, hingga Lembang dan Padalarang.',
+  ],
+  [
+    'Apakah harga sewa tenda dan panggung sudah termasuk pemasangan?',
+    'Ya, tim instalasi kami langsung mengantar, memasang, dan membongkar kembali peralatan sesuai jadwal acara Anda. Akses lokasi dan titik pemasangan akan dikonfirmasi terlebih dahulu oleh admin.',
+  ],
+  [
+    'Bagaimana cara cek stok dan booking peralatan di Ayudha Event?',
+    'Pilih peralatan melalui halaman Katalog (/peralatan) atau langsung ajukan lewat halaman Permintaan Sewa (/permintaan) dengan mengisi tanggal dan lokasi acara. Admin kami akan mengecek ketersediaan stok pada tanggal tersebut dan mengirimkan quotation resmi lewat WhatsApp.',
+  ],
+  [
+    'Apakah layanan Ayudha Event tersedia untuk kebutuhan mendadak atau 24 jam?',
+    'Ya, layanan konsultasi WhatsApp (+62 877-8633-6999), pengiriman, dan dukungan operasional kami tersedia 24 jam mengikuti jadwal acara Anda.',
+  ],
+]
+
+const FAQ_JSONLD = {
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: FAQS.map(([q, a]) => ({
+    '@type': 'Question',
+    name: q,
+    acceptedAnswer: { '@type': 'Answer', text: a },
+  })),
+}
+
 export default async function HomePage() {
   const [categories, products, projects] = await Promise.all([getCategories(), getProducts(), getProjects()])
   const catName = Object.fromEntries(categories.map((c) => [c.id, c.name]))
@@ -156,6 +189,30 @@ export default async function HomePage() {
               <Link key={slug} className="btn o sm" href={`/area-layanan/${slug}`}>
                 Sewa Alat Pesta {label}
               </Link>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="band tint" aria-labelledby="h-faq">
+        <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(FAQ_JSONLD) }} />
+        <div className="wrap">
+          <div className="head">
+            <div>
+              <h2 id="h-faq">Pertanyaan yang sering diajukan</h2>
+              <p>Informasi sewa alat pesta, pengiriman Bandung Raya, dan pemesanan di Ayudha Event.</p>
+            </div>
+            <Link className="link" href="/kontak">Tanya admin langsung</Link>
+          </div>
+          <div className="jobs">
+            {FAQS.map(([q, a], i) => (
+              <details className="job" key={q} open={i === 0}>
+                <summary>
+                  <span className="jt">{q}</span>
+                  <Icon name="down" className="chev" />
+                </summary>
+                <div className="jb"><p>{a}</p></div>
+              </details>
             ))}
           </div>
         </div>
