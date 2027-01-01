@@ -6,6 +6,7 @@ import { PageHead } from '../PageHead'
 export const metadata: Metadata = {
   title: 'Kemitraan Vendor & Sewa Alat Pesta Bandung',
   description: 'Program kemitraan sewa alat pesta Bandung untuk EO, WO, vendor dekorasi, catering, production house, dan perusahaan.',
+  alternates: { canonical: '/kemitraan' },
 }
 
 const TYPES = [

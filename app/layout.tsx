@@ -29,7 +29,6 @@ export const metadata: Metadata = {
     'sewa sound system bandung',
     'ayudha event',
   ],
-  alternates: { canonical: './' },
   openGraph: {
     siteName: SITE.fullName,
     title: `${SITE.name}: Sewa Alat Pesta & Peralatan Event Kota Bandung`,

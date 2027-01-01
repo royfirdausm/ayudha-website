@@ -7,6 +7,7 @@ export const revalidate = 60
 export const metadata: Metadata = {
   title: 'Portofolio Sewa Alat Pesta & Event Bandung',
   description: 'Dokumentasi sewa peralatan event untuk pernikahan, acara perusahaan, konser, pameran, dan acara instansi di Kota Bandung & Bandung Raya.',
+  alternates: { canonical: '/portofolio' },
 }
 
 export default async function PortfolioPage() {

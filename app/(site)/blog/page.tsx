@@ -7,6 +7,7 @@ export const revalidate = 60
 export const metadata: Metadata = {
   title: 'Panduan & Tips Sewa Peralatan Event Bandung',
   description: 'Panduan sewa alat pesta Bandung: cara menghitung kursi, memilih tenda roder atau sarnafil, kebutuhan listrik genset, dan tips event.',
+  alternates: { canonical: '/blog' },
 }
 
 export default async function BlogPage() {

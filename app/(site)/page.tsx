@@ -9,6 +9,9 @@ import { EVENT_TYPES, getCategories, getProducts, getProjects } from '@/lib/data
 import { SITE } from '@/lib/site'
 
 export const revalidate = 60
+export const metadata = {
+  alternates: { canonical: '/' },
+}
 
 const FEATURED = ['tiffany', 'round', 'roder', 'sound', 'panggung', 'chafing', 'led', 'genset']
 const FLOW = [

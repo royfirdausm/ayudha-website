@@ -3,7 +3,7 @@ import { getPosts, getProducts } from '@/lib/data'
 
 const BASE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://ayudhaevent.com').replace(/\/$/, '')
 
-export const revalidate = 3600
+export const revalidate = 60
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const [products, posts] = await Promise.all([getProducts(), getPosts()])

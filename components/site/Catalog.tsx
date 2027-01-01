@@ -7,7 +7,7 @@ import type { Category, Product, StockStatus } from '@/lib/types'
 import { Icon } from '../Icon'
 import { ProductCard } from './ProductCard'
 
-const PER = 9
+const PER = 48
 const PRICES: [string, string, (p: Product) => boolean][] = [
   ['all', 'Semua harga', () => true],
   ['lt50', 'Di bawah Rp50.000', (p) => p.price < 50000],

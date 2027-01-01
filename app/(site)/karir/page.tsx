@@ -5,7 +5,7 @@ import { SITE } from '@/lib/site'
 import { PageHead } from '../PageHead'
 
 export const revalidate = 60
-export const metadata: Metadata = { title: 'Karir', description: 'Lowongan kerja gudang, kru instalasi, driver, teknisi, dan admin.' }
+export const metadata: Metadata = { title: 'Karir', description: 'Lowongan kerja gudang, kru instalasi, driver, teknisi, dan admin.', alternates: { canonical: '/karir' } }
 
 export default async function CareersPage() {
   const jobs = await getJobs()

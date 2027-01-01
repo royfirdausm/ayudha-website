@@ -7,6 +7,7 @@ import { PageHead } from '../PageHead'
 export const metadata: Metadata = {
   title: 'Kontak Sewa Alat Pesta Bandung (24 Jam)',
   description: 'Alamat gudang spesialis sewa alat pesta Bandung di Jl. Rancamalang No.31 Margaasih, WhatsApp +62 877-8633-6999, buka 24 jam.',
+  alternates: { canonical: '/kontak' },
 }
 
 export default function ContactPage() {

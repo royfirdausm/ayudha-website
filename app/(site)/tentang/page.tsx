@@ -7,6 +7,7 @@ import { PageHead } from '../PageHead'
 export const metadata: Metadata = {
   title: 'Tentang Spesialis Sewa Alat Pesta Bandung',
   description: 'Ayudha Event adalah spesialis sewa alat pesta dan peralatan event terpercaya di Kota Bandung, Kabupaten Bandung, dan Cimahi. Buka 24 jam.',
+  alternates: { canonical: '/tentang' },
 }
 
 const STEPS = [
