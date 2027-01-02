@@ -12,13 +12,13 @@
   --sunk2: #E2E1DB;
   --ink: #141B26;
   --ink2: #30343B;
-  --mute: #6B6F77;
+  --mute: #52565E;
   --line: rgba(20, 27, 38, .09);
   --line2: rgba(20, 27, 38, .16);
   --edge: rgba(20, 27, 38, .2);
   --navy: #141B26;
   --navy2: #2A3342;
-  --red: #D93636;
+  --red: #C42525;
   --red2: #B92A2A;
   --blue: #2F5BEA;
   --gray: #ECEBE6;
@@ -297,8 +297,8 @@ p {
 }
 
 .btn.sm {
-  min-height: 38px;
-  padding: 0 15px;
+  min-height: 44px;
+  padding: 0 16px;
   font-size: 14px
 }
 
@@ -849,17 +849,17 @@ p {
 .plan-tabs {
   display: flex;
   flex-wrap: wrap;
-  gap: 8px;
+  gap: 10px;
   margin-bottom: 14px
 }
 
 .plan-tab {
-  height: 34px;
+  min-height: 42px;
   padding: 0 14px;
   border-radius: 999px;
   border: 1px solid rgba(255, 255, 255, .22);
   background: rgba(255, 255, 255, .08);
-  color: rgba(255, 255, 255, .84);
+  color: rgba(255, 255, 255, .92);
   font-size: 13.5px;
   font-weight: 500;
   cursor: pointer;
@@ -1799,7 +1799,7 @@ p {
 .share-in { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px }
 .share-lbl { font-size: 14px; font-weight: 600; color: var(--ink2) }
 .share-btns { display: flex; flex-wrap: wrap; gap: 8px }
-.sh-btn { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 12px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--ink); font-size: 13.5px; font-weight: 500; text-decoration: none; cursor: pointer; transition: transform .15s, border-color .15s }
+.sh-btn { display: inline-flex; align-items: center; gap: 6px; min-height: 44px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--line); background: #fff; color: var(--ink); font-size: 13.5px; font-weight: 500; text-decoration: none; cursor: pointer; transition: transform .15s, border-color .15s }
 .sh-btn:hover { transform: translateY(-1px); border-color: #AEB8C5 }
 .sh-btn svg { width: 16px; height: 16px; flex: none }
 .sh-btn.wa svg { color: #16A34A }
@@ -1892,6 +1892,8 @@ p {
 }
 
 .foot a {
+  display: inline-block;
+  padding: 5px 0;
   color: var(--ink2);
   text-decoration: none
 }
