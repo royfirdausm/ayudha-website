@@ -4,6 +4,7 @@ import '@fontsource/geist-mono/500.css'
 import './site.css'
 import './internal.css'
 import type { Metadata, Viewport } from 'next'
+import Script from 'next/script'
 import { SITE } from '@/lib/site'
 
 const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://ayudhaevent.com').replace(/\/$/, '')
@@ -91,6 +92,15 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="id">
       <body>
+        <Script
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-MJ78RX4R"
+          strategy="afterInteractive"
+        />
+        <Script id="google-analytics" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());`}
+        </Script>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(LOCAL_BUSINESS_JSONLD) }}
