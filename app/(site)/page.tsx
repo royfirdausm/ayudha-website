@@ -101,12 +101,12 @@ export default async function HomePage() {
               const photo = catProducts.find((p) => p.image_url)?.image_url
               return (
               <article className="cat" key={c.id}>
-                <div className="art">{photo ? <img className="ph-img" src={photo} alt={c.name} loading="lazy" /> : <Svg html={vig(c.art ?? [])} />}</div>
+                <div className="art">{photo ? <img className="ph-img" src={photo} alt={c.name} width={400} height={300} loading="lazy" /> : <Svg html={vig(c.art ?? [])} />}</div>
                 <div className="cat-b">
                   <h3>{c.name}</h3>
                   <p>{c.description}</p>
                   <p className="items">{catProducts.map((p) => p.name).join(', ')}</p>
-                  <Link className="btn o sm" href={`/peralatan?kategori=${c.id}`}>Lihat Peralatan</Link>
+                  <Link className="btn o sm" href={`/kategori/${c.id}`}>Lihat {c.name}</Link>
                 </div>
               </article>
               )

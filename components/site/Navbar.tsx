@@ -108,7 +108,7 @@ export function Navbar({ menu }: { menu: MenuData }) {
                 <span className="label">Kategori</span>
                 <ul className="mega-list cols2">
                   {menu.categories.filter((c) => c.count > 0).map((c) => (
-                    <li key={c.id}><Link href={`/peralatan?kategori=${c.id}`}>{c.name}<span>{c.count}</span></Link></li>
+                    <li key={c.id}><Link href={`/kategori/${c.id}`}>{c.name}<span>{c.count}</span></Link></li>
                   ))}
                 </ul>
                 <Link className="btn r sm" href="/peralatan">Semua peralatan <Icon name="arrow" /></Link>

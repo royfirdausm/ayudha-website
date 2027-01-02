@@ -11,11 +11,11 @@ const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://ayudhaevent.com')
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
   title: {
-    default: `${SITE.name}: Sewa Alat Pesta & Peralatan Event Kota Bandung`,
+    default: `${SITE.name}: Sewa Alat Pesta & Event Bandung`,
     template: `%s | ${SITE.name} Bandung`,
   },
   description:
-    'Sewa alat pesta dan peralatan event terlengkap di Kota Bandung & Bandung Raya: tenda roder, sarnafil, kursi Tiffany, Futura, meja, panggung, sound system, lighting, LED screen, dan AC standing. Buka 24 jam, dikirim dan dipasang tim sendiri.',
+    'Spesialis sewa alat pesta & peralatan event Kota Bandung: tenda roder, kursi Tiffany, Futura, panggung, sound system & lighting 24 jam.',
   keywords: [
     'sewa alat pesta bandung',
     'spesialis sewa alat pesta bandung',
@@ -31,9 +31,9 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     siteName: SITE.fullName,
-    title: `${SITE.name}: Sewa Alat Pesta & Peralatan Event Kota Bandung`,
+    title: `${SITE.name}: Sewa Alat Pesta & Event Bandung`,
     description:
-      'Sewa alat pesta, tenda, kursi, panggung, sound system, dan lighting di Kota Bandung & Bandung Raya. Siap kirim dan pasang 24 jam.',
+      'Spesialis sewa alat pesta & peralatan event Kota Bandung: tenda roder, kursi Tiffany, Futura, panggung, sound system & lighting 24 jam.',
     locale: 'id_ID',
     type: 'website',
   },

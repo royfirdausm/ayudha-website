@@ -1,13 +1,13 @@
 import type { MetadataRoute } from 'next'
 import { AREAS } from '@/lib/areas'
-import { getPosts, getProducts } from '@/lib/data'
+import { getCategories, getPosts, getProducts } from '@/lib/data'
 
 const BASE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://ayudhaevent.com').replace(/\/$/, '')
 
 export const revalidate = 60
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  const [products, posts] = await Promise.all([getProducts(), getPosts()])
+  const [products, posts, categories] = await Promise.all([getProducts(), getPosts(), getCategories()])
   const now = new Date()
 
   const staticRoutes: MetadataRoute.Sitemap = [
@@ -44,5 +44,12 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
     priority: 0.8,
   }))
 
-  return [...staticRoutes, ...productRoutes, ...postRoutes, ...areaRoutes]
+  const categoryRoutes: MetadataRoute.Sitemap = categories.map((c) => ({
+    url: `${BASE_URL}/kategori/${c.id}`,
+    lastModified: now,
+    changeFrequency: 'weekly',
+    priority: 0.85,
+  }))
+
+  return [...staticRoutes, ...categoryRoutes, ...productRoutes, ...postRoutes, ...areaRoutes]
 }

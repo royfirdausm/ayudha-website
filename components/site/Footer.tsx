@@ -36,7 +36,7 @@ export function Footer({ categories }: { categories: Category[] }) {
           <p className="desc">{SITE.description}</p>
         </div>
         <div>
-          <h4>Jelajahi</h4>
+          <h3>Jelajahi</h3>
           <ul>
             {[['/peralatan', 'Katalog'], ['/area-layanan', 'Area layanan Bandung'], ['/blog', 'Panduan'], ['/portofolio', 'Portofolio'], ['/permintaan', 'Minta penawaran'], ['/tentang', 'Tentang kami'], ['/kemitraan', 'Kemitraan'], ['/karir', 'Karir'], ['/kontak', 'Kontak']].map(([h, l]) => (
               <li key={h}><Link href={h}>{l}</Link></li>
@@ -44,16 +44,16 @@ export function Footer({ categories }: { categories: Category[] }) {
           </ul>
         </div>
         <div>
-          <h4>Kategori</h4>
+          <h3>Kategori</h3>
           <ul style={{ display: 'grid', gridTemplateColumns: 'repeat(2, minmax(0, 1fr))', gap: '0 16px' }}>
             {categories.slice(0, 12).map((c) => (
-              <li key={c.id}><Link href={`/peralatan?kategori=${c.id}`}>{c.name}</Link></li>
+              <li key={c.id}><Link href={`/kategori/${c.id}`}>{c.name}</Link></li>
             ))}
-            <li style={{ gridColumn: '1 / -1' }}><Link href="/peralatan">Semua kategori →</Link></li>
+            <li style={{ gridColumn: '1 / -1' }}><Link href="/peralatan">Semua kategori</Link></li>
           </ul>
         </div>
         <div>
-          <h4>Kontak</h4>
+          <h3>Kontak</h3>
           <ul>
             <li>{SITE.address}</li>
             <li>{SITE.email}</li>
