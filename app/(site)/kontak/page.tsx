@@ -36,6 +36,39 @@ export default function ContactPage() {
             />
           </div>
           <p style={{ marginTop: 14 }}><a className="link" href={maps} target="_blank" rel="noopener noreferrer">Buka di Google Maps</a></p>
+
+          <div
+            style={{
+              marginTop: 24,
+              padding: '20px 22px',
+              border: '1px solid var(--line)',
+              borderRadius: 16,
+              background: '#fff',
+            }}
+          >
+            <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'center', justifyContent: 'space-between', gap: 12 }}>
+              <div>
+                <span style={{ fontSize: 12.5, fontWeight: 700, textTransform: 'uppercase', letterSpacing: '.06em', color: 'var(--mute)' }}>
+                  Google Review
+                </span>
+                <h2 style={{ fontSize: 19, margin: '4px 0 0', color: 'var(--navy)' }}>{SITE.fullName}</h2>
+              </div>
+              <div style={{ textAlign: 'right' }}>
+                <div style={{ fontSize: 24, fontWeight: 800, color: 'var(--navy)', lineHeight: 1 }}>
+                  4,4 <span style={{ color: '#F59E0B', fontSize: 20 }}>★★★★☆</span>
+                </div>
+                <span style={{ fontSize: 13, color: 'var(--mute)' }}>150 ulasan Google</span>
+              </div>
+            </div>
+            <p style={{ marginTop: 12, fontSize: 14.5, color: 'var(--ink2)', lineHeight: 1.55 }}>
+              Lihat testimoni dan pengalaman pelanggan sewa alat pesta, tenda, kursi, panggung, dan sound system bersama Ayudha Event di Bandung Raya.
+            </p>
+            <div style={{ display: 'flex', flexWrap: 'wrap', gap: 10, marginTop: 14 }}>
+              <a className="btn n sm" href={maps} target="_blank" rel="noopener noreferrer">
+                Lihat semua ulasan di Google Maps
+              </a>
+            </div>
+          </div>
         </div>
         <ContactForm />
       </div>

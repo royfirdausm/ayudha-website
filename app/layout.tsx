@@ -80,6 +80,11 @@ const LOCAL_BUSINESS_JSONLD = {
     },
   ],
   sameAs: [`https://www.instagram.com/${SITE.instagram}`],
+  aggregateRating: {
+    '@type': 'AggregateRating',
+    ratingValue: '4.4',
+    reviewCount: '150',
+  },
 }
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
